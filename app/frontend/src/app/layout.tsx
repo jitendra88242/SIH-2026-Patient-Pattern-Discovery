@@ -25,11 +25,11 @@ export default function RootLayout({
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row items-center justify-between gap-4">
             <div>
               <p className="font-semibold text-slate-700">SIH26047 Ministry of Ayush &bull; Patient Presentation Pattern Discovery</p>
-              <p>Scientific Evaluation: ARI 0.1162 (+45.8% over baseline) &bull; Tested on 1,678 usable presentation notes.</p>
+              <p>Exploratory research prototype. Metrics are shown only where loaded from backend evaluation artifacts.</p>
             </div>
             <div className="text-right">
               <p className="text-amber-700 font-medium">Non-diagnostic exploratory prototype. Make no clinical decisions based solely on this tool.</p>
-              <p>Raw Data SHA-256: <code>a92cb78569...34612d4</code></p>
+              <p>Dataset and evaluation claims require independent verification.</p>
             </div>
           </div>
         </footer>
