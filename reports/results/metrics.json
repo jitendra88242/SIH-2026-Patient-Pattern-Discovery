@@ -1,0 +1,246 @@
+{
+  "manifest": {
+    "project": "SIH26047 Patient Presentation Pattern Discovery",
+    "model_run_id": "tfidf_svd_30_kmeans_k_10",
+    "run_mode": "development",
+    "preregistration_hash": "7edf83187bc3aeb02bb718ccb5ed97759425a605ea6f95622c03b30e7ab971bf",
+    "seed": 42,
+    "n_perm_completed": 100,
+    "n_boot_completed": 100,
+    "runtime_seconds": 6.61,
+    "timestamp_utc": "2026-11-03T12:44:19.289682+00:00"
+  },
+  "baseline_comparison": {
+    "rule_baseline_k13": {
+      "k": 13,
+      "specialty_purity": 0.3571,
+      "specialty_ari": 0.0797,
+      "specialty_nmi": 0.2871,
+      "dx_purity": 0.303,
+      "dx_ari": 0.0333,
+      "dx_nmi": 0.2373
+    },
+    "cc_kmeans_ablation_k13": {
+      "k": 13,
+      "specialty_purity": 0.3661,
+      "specialty_ari": 0.0876,
+      "specialty_nmi": 0.3,
+      "dx_purity": 0.3333,
+      "dx_ari": 0.0329,
+      "dx_nmi": 0.3297
+    },
+    "best_clustering_model_k10": {
+      "k": 10,
+      "specialty_purity": 0.4107,
+      "specialty_ari": 0.1162,
+      "specialty_nmi": 0.4215,
+      "specialty_silhouette": 0.119,
+      "dx_purity": 0.4848,
+      "dx_ari": 0.0941,
+      "dx_nmi": 0.5594
+    }
+  },
+  "evaluations": {
+    "test_representative": {
+      "n_notes": 155,
+      "k": 10,
+      "specialty_evaluation": {
+        "n": 112,
+        "n_clusters": 10,
+        "purity": 0.4107,
+        "majority_purity": 0.1964,
+        "ari": 0.1162,
+        "nmi": 0.4215,
+        "silhouette": 0.119,
+        "permutation_null": {
+          "n_permutations": 100,
+          "purity_mean": 0.2821,
+          "purity_p95": 0.3125,
+          "ari_mean": 0.0013,
+          "ari_p95": 0.024,
+          "nmi_mean": 0.2611,
+          "nmi_p95": 0.2846
+        },
+        "bootstrap_ci": {
+          "n_bootstraps": 100,
+          "purity_ci95": [
+            0.3882,
+            0.5315
+          ],
+          "ari_ci95": [
+            0.1142,
+            0.2351
+          ],
+          "nmi_ci95": [
+            0.4319,
+            0.5484
+          ]
+        }
+      },
+      "dx_group_evaluation": {
+        "n": 33,
+        "n_clusters": 9,
+        "purity": 0.4848,
+        "majority_purity": 0.2121,
+        "ari": 0.0941,
+        "nmi": 0.5594,
+        "silhouette": 0.0558,
+        "permutation_null": {
+          "n_permutations": 100,
+          "purity_mean": 0.4006,
+          "purity_p95": 0.4561,
+          "ari_mean": 0.0045,
+          "ari_p95": 0.0745,
+          "nmi_mean": 0.5065,
+          "nmi_p95": 0.5596
+        },
+        "bootstrap_ci": {
+          "n_bootstraps": 100,
+          "purity_ci95": [
+            0.5152,
+            0.7273
+          ],
+          "ari_ci95": [
+            0.1371,
+            0.4708
+          ],
+          "nmi_ci95": [
+            0.5615,
+            0.7324
+          ]
+        }
+      }
+    },
+    "test_full": {
+      "n_notes": 340,
+      "k": 10,
+      "specialty_evaluation": {
+        "n": 206,
+        "n_clusters": 10,
+        "purity": 0.3447,
+        "majority_purity": 0.1942,
+        "ari": 0.0986,
+        "nmi": 0.3578,
+        "silhouette": 0.1562,
+        "permutation_null": {
+          "n_permutations": 100,
+          "purity_mean": 0.2199,
+          "purity_p95": 0.2379,
+          "ari_mean": -0.0007,
+          "ari_p95": 0.0099,
+          "nmi_mean": 0.2069,
+          "nmi_p95": 0.224
+        },
+        "bootstrap_ci": {
+          "n_bootstraps": 100,
+          "purity_ci95": [
+            0.3153,
+            0.4126
+          ],
+          "ari_ci95": [
+            0.0944,
+            0.1848
+          ],
+          "nmi_ci95": [
+            0.3804,
+            0.4627
+          ]
+        }
+      },
+      "dx_group_evaluation": {
+        "n": 71,
+        "n_clusters": 9,
+        "purity": 0.507,
+        "majority_purity": 0.1831,
+        "ari": 0.2416,
+        "nmi": 0.5879,
+        "silhouette": 0.2253,
+        "permutation_null": {
+          "n_permutations": 100,
+          "purity_mean": 0.2999,
+          "purity_p95": 0.3528,
+          "ari_mean": 0.004,
+          "ari_p95": 0.0522,
+          "nmi_mean": 0.3022,
+          "nmi_p95": 0.362
+        },
+        "bootstrap_ci": {
+          "n_bootstraps": 100,
+          "purity_ci95": [
+            0.4789,
+            0.6908
+          ],
+          "ari_ci95": [
+            0.2047,
+            0.4684
+          ],
+          "nmi_ci95": [
+            0.5682,
+            0.7129
+          ]
+        }
+      }
+    }
+  },
+  "ablations": {
+    "A1_CC_only": {
+      "description": "chief_complaint",
+      "specialty_ari": 0.0973,
+      "specialty_purity": 0.3661,
+      "dx_ari": 0.0272,
+      "dx_purity": 0.303,
+      "silhouette": 0.6493
+    },
+    "A2_CC_HPI": {
+      "description": "presentation_text",
+      "specialty_ari": 0.1593,
+      "specialty_purity": 0.4464,
+      "dx_ari": 0.1508,
+      "dx_purity": 0.4848,
+      "silhouette": 0.0947
+    },
+    "A3_Primary_CC_HPI_ROS": {
+      "description": "Primary: CC + HPI + ROS (presentation_text)",
+      "specialty_ari": 0.1162,
+      "specialty_purity": 0.4107,
+      "dx_ari": 0.0941,
+      "dx_purity": 0.4848,
+      "silhouette": 0.119
+    },
+    "A4_Extended_History": {
+      "description": "extended_text",
+      "specialty_ari": 0.1461,
+      "specialty_purity": 0.4554,
+      "dx_ari": 0.1407,
+      "dx_purity": 0.5455,
+      "silhouette": 0.1108
+    }
+  },
+  "sensitivity": {
+    "masking": {
+      "description": "Diagnostic entity words masked via src/masking.py",
+      "specialty_ari": 0.1092,
+      "specialty_purity": 0.4018,
+      "silhouette": 0.1157
+    },
+    "referral_cc_exclusion": {
+      "n_notes_retained": 155,
+      "specialty_ari": 0.1162,
+      "specialty_purity": 0.4107
+    }
+  },
+  "template_confound": {
+    "ari_clusters_vs_header_signature": 0.0007,
+    "nmi_clusters_vs_header_signature": 0.6051,
+    "ari_clusters_vs_clinical_specialty": 0.1162,
+    "is_format_driven_flag": false,
+    "interpretation": "Clinical content dominates: Presentation patterns exhibit greater concordance with clinical specialty than with header template format."
+  },
+  "calibration": {
+    "h6_cutoff": 0.4333,
+    "train_sim_mean": 0.6461,
+    "train_sim_median": 0.6608,
+    "train_sim_p5": 0.4333,
+    "train_sim_p25": 0.5746
+  }
+}

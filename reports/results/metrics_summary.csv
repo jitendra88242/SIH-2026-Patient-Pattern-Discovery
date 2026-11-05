@@ -1,0 +1,4 @@
+Model / Baseline,k,Specialty ARI,Specialty Purity,Specialty NMI,DxGroup ARI,DxGroup Purity,Silhouette
+Rule-Based CC Lexicon,13,0.0797,0.3571,0.2871,0.0333,0.303,N/A
+CC-only TF-IDF + KMeans,13,0.0876,0.3661,0.3,0.0329,0.3333,0.5699
+Pattern Discovery (tfidf_svd_30_kmeans_k_10),10,0.1162,0.4107,0.4215,0.0941,0.4848,0.119

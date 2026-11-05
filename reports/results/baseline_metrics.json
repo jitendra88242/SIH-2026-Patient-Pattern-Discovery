@@ -1,0 +1,255 @@
+{
+  "manifest": {
+    "module_sha256": "1983b25b38f0e99a9752c2546557e61c39b833acf92df7c227d9e3d80f58e506",
+    "n_records_total": 1678,
+    "seed": 42,
+    "n_permutations": 100,
+    "n_bootstraps": 100
+  },
+  "exact_cc_reference": {
+    "total_unique_strings": 329,
+    "singletons": 17,
+    "singleton_fraction": 0.0517
+  },
+  "rule_baseline": {
+    "test_representative": {
+      "n_notes": 155,
+      "n_clusters": 13,
+      "cluster_distribution": {
+        "no_cc": 91,
+        "other": 40,
+        "musculoskeletal_back_joint": 5,
+        "abdominal_pain": 3,
+        "injury_trauma": 3,
+        "headache_neurologic": 3,
+        "urinary_renal": 2,
+        "respiratory_dyspnea": 2,
+        "psychiatric_behavioral": 2,
+        "general_fatigue_weakness": 1,
+        "ent_symptoms": 1,
+        "gynecologic_obstetric": 1,
+        "skin_lesion_rash": 1
+      },
+      "specialty_evaluation": {
+        "n": 112,
+        "n_clusters": 11,
+        "purity": 0.3571,
+        "majority_purity": 0.1964,
+        "ari": 0.0797,
+        "nmi": 0.2871,
+        "silhouette": null,
+        "permutation_null": {
+          "n_permutations": 100,
+          "purity_mean": 0.2793,
+          "purity_p95": 0.3129,
+          "ari_mean": -0.0016,
+          "ari_p95": 0.0333,
+          "nmi_mean": 0.2133,
+          "nmi_p95": 0.2501
+        },
+        "bootstrap_ci": {
+          "n_bootstraps": 100,
+          "purity_ci95": [
+            0.3214,
+            0.469
+          ],
+          "ari_ci95": [
+            0.0474,
+            0.1693
+          ],
+          "nmi_ci95": [
+            0.2679,
+            0.4088
+          ]
+        }
+      },
+      "dx_group_evaluation": {
+        "n": 33,
+        "n_clusters": 3,
+        "purity": 0.303,
+        "majority_purity": 0.2121,
+        "ari": 0.0333,
+        "nmi": 0.2373,
+        "silhouette": null,
+        "permutation_null": {
+          "n_permutations": 100,
+          "purity_mean": 0.2542,
+          "purity_p95": 0.303,
+          "ari_mean": -0.0014,
+          "ari_p95": 0.04,
+          "nmi_mean": 0.1938,
+          "nmi_p95": 0.26
+        },
+        "bootstrap_ci": {
+          "n_bootstraps": 100,
+          "purity_ci95": [
+            0.2424,
+            0.4705
+          ],
+          "ari_ci95": [
+            -0.0139,
+            0.1671
+          ],
+          "nmi_ci95": [
+            0.1631,
+            0.4239
+          ]
+        }
+      }
+    },
+    "test_full": {
+      "n_notes": 340,
+      "n_clusters": 13,
+      "cluster_distribution": {
+        "no_cc": 195,
+        "other": 90,
+        "musculoskeletal_back_joint": 12,
+        "headache_neurologic": 7,
+        "urinary_renal": 6,
+        "abdominal_pain": 6,
+        "respiratory_dyspnea": 6,
+        "injury_trauma": 5,
+        "general_fatigue_weakness": 3,
+        "psychiatric_behavioral": 3,
+        "skin_lesion_rash": 3,
+        "ent_symptoms": 2,
+        "gynecologic_obstetric": 2
+      },
+      "specialty_evaluation": {
+        "n": 206,
+        "n_clusters": 13,
+        "purity": 0.2233,
+        "majority_purity": 0.1942,
+        "ari": 0.0052,
+        "nmi": 0.2031,
+        "silhouette": null,
+        "permutation_null": {
+          "n_permutations": 100,
+          "purity_mean": 0.2328,
+          "purity_p95": 0.2478,
+          "ari_mean": 0.0008,
+          "ari_p95": 0.0155,
+          "nmi_mean": 0.1718,
+          "nmi_p95": 0.1945
+        },
+        "bootstrap_ci": {
+          "n_bootstraps": 100,
+          "purity_ci95": [
+            0.2184,
+            0.3058
+          ],
+          "ari_ci95": [
+            -0.0089,
+            0.045
+          ],
+          "nmi_ci95": [
+            0.1899,
+            0.2843
+          ]
+        }
+      },
+      "dx_group_evaluation": {
+        "n": 71,
+        "n_clusters": 3,
+        "purity": 0.2676,
+        "majority_purity": 0.1831,
+        "ari": 0.0564,
+        "nmi": 0.2515,
+        "silhouette": null,
+        "permutation_null": {
+          "n_permutations": 100,
+          "purity_mean": 0.2154,
+          "purity_p95": 0.2535,
+          "ari_mean": 0.0001,
+          "ari_p95": 0.0256,
+          "nmi_mean": 0.1001,
+          "nmi_p95": 0.1387
+        },
+        "bootstrap_ci": {
+          "n_bootstraps": 100,
+          "purity_ci95": [
+            0.232,
+            0.3877
+          ],
+          "ari_ci95": [
+            0.0328,
+            0.1413
+          ],
+          "nmi_ci95": [
+            0.2259,
+            0.3818
+          ]
+        }
+      }
+    }
+  },
+  "cc_kmeans_ablation": {
+    "k": 13,
+    "specialty_evaluation": {
+      "n": 112,
+      "n_clusters": 10,
+      "purity": 0.3661,
+      "majority_purity": 0.1964,
+      "ari": 0.0876,
+      "nmi": 0.3,
+      "silhouette": 0.5699,
+      "permutation_null": {
+        "n_permutations": 100,
+        "purity_mean": 0.2743,
+        "purity_p95": 0.3125,
+        "ari_mean": -0.0025,
+        "ari_p95": 0.0355,
+        "nmi_mean": 0.2085,
+        "nmi_p95": 0.24
+      },
+      "bootstrap_ci": {
+        "n_bootstraps": 100,
+        "purity_ci95": [
+          0.3214,
+          0.46
+        ],
+        "ari_ci95": [
+          0.0577,
+          0.1799
+        ],
+        "nmi_ci95": [
+          0.2933,
+          0.4112
+        ]
+      }
+    },
+    "dx_group_evaluation": {
+      "n": 33,
+      "n_clusters": 5,
+      "purity": 0.3333,
+      "majority_purity": 0.2121,
+      "ari": 0.0329,
+      "nmi": 0.3297,
+      "silhouette": 0.7335,
+      "permutation_null": {
+        "n_permutations": 100,
+        "purity_mean": 0.3015,
+        "purity_p95": 0.3636,
+        "ari_mean": 0.0009,
+        "ari_p95": 0.04,
+        "nmi_mean": 0.2939,
+        "nmi_p95": 0.3653
+      },
+      "bootstrap_ci": {
+        "n_bootstraps": 100,
+        "purity_ci95": [
+          0.303,
+          0.5008
+        ],
+        "ari_ci95": [
+          -0.0063,
+          0.1784
+        ],
+        "nmi_ci95": [
+          0.2135,
+          0.4999
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "manifest": {
+    "project": "SIH26047 Patient Presentation Pattern Discovery",
+    "winning_run_id": "tfidf_svd_30_kmeans_k_10",
+    "selection_rule": "Deviation logged (DEVIATION-01): No config met stability >= 0.50 (max observed was 0.418); selected config with highest stability among valid non-degenerate models (noise <= 30%, min_cluster >= 1%).",
+    "representation": "tfidf_svd_30",
+    "algorithm": "kmeans",
+    "n_clusters": 10,
+    "train_silhouette_cosine": 0.1451,
+    "train_stability_mean_ari": 0.4182,
+    "h6_no_confident_match_cutoff": 0.4333,
+    "features_hash": "000f088392447cdfb136e9afc95811ead68441bbfcc5a3c9ef43f40e1b908c29",
+    "splits_hash": "4121d0f61d37a313e845a9e91556e9940c3deefa31686f73f2e5142066f875f2",
+    "preregistration_hash": "7edf83187bc3aeb02bb718ccb5ed97759425a605ea6f95622c03b30e7ab971bf",
+    "seed": 42,
+    "run_mode": "development",
+    "python_version": "3.11.9",
+    "scikit_learn_version": "pandas"
+  },
+  "best_metrics": {
+    "run_id": "tfidf_svd_30_kmeans_k_10",
+    "representation": "tfidf_svd_30",
+    "algorithm": "kmeans",
+    "param_name": "k",
+    "param_value": 10,
+    "n_clusters": 10,
+    "silhouette_cosine": 0.1451,
+    "stability_mean_ari": 0.4182,
+    "min_cluster_size": 58,
+    "min_cluster_fraction": 0.0433,
+    "noise_fraction": 0.0,
+    "h5_qualified": false
+  }
+}

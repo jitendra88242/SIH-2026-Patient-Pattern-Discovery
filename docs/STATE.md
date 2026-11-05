@@ -1,0 +1,21 @@
+# Project State: SIH26047 Patient Presentation Pattern Discovery
+
+- **Last Completed Gate:** Gate 10 (Final Integration & Documentation)
+- **Current Phase:** Completed (Ready for User Review, Submission, and Demonstration)
+- **Winning Model:** `tfidf_svd_30_kmeans_k_10` (k=10, test ARI=0.1162 vs baseline 0.0797, relative gain +45.8%)
+- **Gate 1 Decision:** GO WITH LIMITATIONS (1,678 usable notes >= 500)
+- **Gate 2 Decision:** PREREGISTRATION.md frozen (SHA-256: `7edf83187bc3aeb02bb718ccb5ed97759425a605ea6f95622c03b30e7ab971bf`)
+- **Gate 3 Decision:** PASS (Leakage guards passed, disjoint group-aware splits)
+- **Gate 4 Decision:** PASS (18-category rule-based CC baseline scored and hashed)
+- **Gate 5 Decision:** PASS (Label-free model exploration & selection; models persisted)
+- **Gate 6 Decision:** PASS (Scientific evaluation complete; RESULTS.md and metrics.json generated)
+- **Gate 7 Decision:** PASS (PatternMatcher verified with H6 cutoff 0.4333)
+- **Gate 8 Decision:** PASS (FastAPI REST service verified; all unit tests passing)
+- **Gate 9 Decision:** PASS (Next.js App Router frontend built with zero errors)
+- **Gate 10 Decision:** PASS (Final integration verified; 40 automated tests passing; documentation complete)
+- **Open Blockers:** None
+- **Run Mode:** development
+- **Label Status:** PROVISIONAL (Human review pending per Project Heuristic H3)
+- **Active Deviations:** DEVIATION-01 (stability threshold fallback)
+- **Dataset SHA-256:** `a92cb78569f460606661ee7da50c92305b60d0fac2be4b06c8d2de0f234612d4`
+- **Updated:** 2026-11-04T00:35:00Z

@@ -1,0 +1,97 @@
+{
+  "manifest": {
+    "project": "SIH26047 Patient Presentation Pattern Discovery",
+    "seed": 42,
+    "preregistration_hash": "7edf83187bc3aeb02bb718ccb5ed97759425a605ea6f95622c03b30e7ab971bf",
+    "run_mode": "development"
+  },
+  "data": {
+    "features_path": "Data/processed/features_input.csv",
+    "splits_path": "Data/processed/splits.csv",
+    "feature_column": "presentation_text"
+  },
+  "representations": [
+    {
+      "name": "tfidf_raw",
+      "type": "tfidf",
+      "params": {
+        "max_features": 2500,
+        "ngram_range": [1, 2],
+        "sublinear_tf": true,
+        "min_df": 3,
+        "max_df": 0.85
+      }
+    },
+    {
+      "name": "tfidf_svd_30",
+      "type": "tfidf_svd",
+      "tfidf_params": {
+        "max_features": 2500,
+        "ngram_range": [1, 2],
+        "sublinear_tf": true,
+        "min_df": 3,
+        "max_df": 0.85
+      },
+      "svd_components": 30
+    },
+    {
+      "name": "tfidf_svd_60",
+      "type": "tfidf_svd",
+      "tfidf_params": {
+        "max_features": 2500,
+        "ngram_range": [1, 2],
+        "sublinear_tf": true,
+        "min_df": 3,
+        "max_df": 0.85
+      },
+      "svd_components": 60
+    },
+    {
+      "name": "tfidf_svd_100",
+      "type": "tfidf_svd",
+      "tfidf_params": {
+        "max_features": 2500,
+        "ngram_range": [1, 2],
+        "sublinear_tf": true,
+        "min_df": 3,
+        "max_df": 0.85
+      },
+      "svd_components": 100
+    }
+  ],
+  "algorithms": [
+    {
+      "family": "kmeans",
+      "compatible_representations": ["tfidf_raw", "tfidf_svd_30", "tfidf_svd_60", "tfidf_svd_100"],
+      "k_values": [5, 8, 10, 12, 15, 18, 20, 25],
+      "params": {
+        "n_init": 10,
+        "random_state": 42
+      }
+    },
+    {
+      "family": "agglomerative",
+      "compatible_representations": ["tfidf_svd_30", "tfidf_svd_60", "tfidf_svd_100"],
+      "k_values": [5, 8, 10, 12, 15, 18, 20, 25],
+      "params": {
+        "linkage": "ward"
+      }
+    },
+    {
+      "family": "hdbscan",
+      "compatible_representations": ["tfidf_svd_30", "tfidf_svd_60"],
+      "min_cluster_sizes": [5, 10, 15, 25],
+      "params": {
+        "metric": "euclidean"
+      }
+    }
+  ],
+  "selection_criteria_h5": {
+    "min_stability": 0.50,
+    "stability_subsamples": 20,
+    "subsample_fraction": 0.80,
+    "min_cluster_fraction": 0.01,
+    "max_noise_fraction": 0.30
+  }
+}
+

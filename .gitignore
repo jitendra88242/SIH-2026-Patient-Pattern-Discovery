@@ -1,0 +1,37 @@
+# environments
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+.env
+node_modules/
+.next/
+
+# raw and derived data are not committed (see Data/README.md)
+Data/*.csv
+Data/processed/
+reports/audit_records.csv
+reports/manual_review/sample.md
+
+# trained artifacts
+models/*
+!models/.gitkeep
+*.joblib
+*.pkl
+
+# Local data and sensitive files
+Data/
+.env
+.env.*
+.venv/
+venv/
+node_modules/
+__pycache__/
+.pytest_cache/
+*.pyc
+
+# Local review and assignment exports
+reports/manual_review/*.csv
+reports/results/test_assignments.csv
