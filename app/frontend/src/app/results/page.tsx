@@ -9,7 +9,6 @@ import {
   Tag,
   HelpCircle,
   Stethoscope,
-  Info,
   ShieldAlert,
 } from "lucide-react";
 import { MatchResponse } from "../../types/api";
