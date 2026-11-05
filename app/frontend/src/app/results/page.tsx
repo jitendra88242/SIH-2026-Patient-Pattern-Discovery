@@ -6,6 +6,7 @@ import {
   CheckCircle2,
   AlertTriangle,
   ArrowLeft,
+  Info,
   Tag,
   HelpCircle,
   Stethoscope,
