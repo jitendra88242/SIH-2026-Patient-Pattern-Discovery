@@ -6,34 +6,22 @@ import { Layers, Search, ArrowRight, Tag, Users, CheckCircle2, Stethoscope } fro
 import { fetchPatterns } from "../../lib/api";
 import { PatternProfile } from "../../types/api";
 
-// Fallback profiles from models/pattern_profiles.json for static/offline resilience
-const FALLBACK_PATTERNS: PatternProfile[] = [
-  { pattern_id: 0, display_name: "Pattern 1: circumcision, otitis, congestion, mom", train_size: 110, train_fraction: 0.0822, top_terms: ["circumcision", "otitis", "congestion", "mom", "acting", "feeding"], exemplar_row_ids: [4595, 1948, 1884] },
-  { pattern_id: 1, display_name: "Pattern 2: respect, suicidal, epilepsy, paranoid", train_size: 165, train_fraction: 0.1233, top_terms: ["respect", "suicidal", "epilepsy", "paranoid", "drugs", "thoughts"], exemplar_row_ids: [4158, 1776, 2802] },
-  { pattern_id: 2, display_name: "Pattern 3: aphasia, toilet, altered, staff", train_size: 89, train_fraction: 0.0665, top_terms: ["aphasia", "toilet", "altered", "staff", "emergency", "ambulance"], exemplar_row_ids: [4339, 4426, 4402] },
-  { pattern_id: 3, display_name: "Pattern 4: rhinitis, allergic, obstruction, turbinate", train_size: 124, train_fraction: 0.0927, top_terms: ["rhinitis", "allergic", "obstruction", "turbinate", "nasal", "septum"], exemplar_row_ids: [1560, 4802, 1492] },
-  { pattern_id: 4, display_name: "Pattern 5: spine, flexion, lumbar, paresthesias", train_size: 212, train_fraction: 0.1584, top_terms: ["spine", "flexion", "lumbar", "paresthesias", "radicular", "disc"], exemplar_row_ids: [3900, 4018, 204] },
-  { pattern_id: 5, display_name: "Pattern 6: coronary, angina, dyspnea, catheterization", train_size: 178, train_fraction: 0.1330, top_terms: ["coronary", "angina", "dyspnea", "catheterization", "stent", "infarction"], exemplar_row_ids: [2727, 2699, 2736] },
-  { pattern_id: 6, display_name: "Pattern 7: abdominal, quadrant, nausea, vomiting", train_size: 195, train_fraction: 0.1457, top_terms: ["abdominal", "quadrant", "nausea", "vomiting", "tenderness", "bowel"], exemplar_row_ids: [2928, 3012, 2901] },
-  { pattern_id: 7, display_name: "Pattern 8: hematuria, dysuria, prostate, bladder", train_size: 102, train_fraction: 0.0762, top_terms: ["hematuria", "dysuria", "prostate", "bladder", "voiding", "calculus"], exemplar_row_ids: [4912, 4955, 4880] },
-  { pattern_id: 8, display_name: "Pattern 9: laceration, fracture, contusion, suture", train_size: 141, train_fraction: 0.1054, top_terms: ["laceration", "fracture", "contusion", "suture", "trauma", "fall"], exemplar_row_ids: [2104, 2156, 2190] },
-  { pattern_id: 9, display_name: "Pattern 10: cough, fever, sputum, wheezing", train_size: 122, train_fraction: 0.0912, top_terms: ["cough", "fever", "sputum", "wheezing", "congestion", "rales"], exemplar_row_ids: [3612, 3650, 3688] },
-];
-
 export default function PatternsPage() {
-  const [patterns, setPatterns] = useState<PatternProfile[]>(FALLBACK_PATTERNS);
+  const [patterns, setPatterns] = useState<PatternProfile[]>([]);
+  const [loading, setLoading] = useState(true);
+  const [error, setError] = useState<string | null>(null);
   const [search, setSearch] = useState("");
   const [selectedPattern, setSelectedPattern] = useState<PatternProfile | null>(null);
 
   useEffect(() => {
     fetchPatterns()
       .then((res) => {
-        if (res.patterns && res.patterns.length > 0) {
-          setPatterns(res.patterns);
-        }
+        setPatterns(res.patterns || []);
+        setLoading(false);
       })
       .catch((err) => {
-        console.warn("Using fallback pattern profiles:", err.message);
+        setError(err instanceof Error ? err.message : "Unable to load patterns from the API.");
+        setLoading(false);
       });
   }, []);
 
@@ -70,6 +58,9 @@ export default function PatternsPage() {
         </Link>
       </div>
 
+      {loading && <p className="text-sm text-slate-500">Loading patterns from the API...</p>}
+      {error && <div role="alert" className="rounded-lg border border-amber-200 bg-amber-50 p-4 text-sm text-amber-900">Pattern data unavailable: {error}. No offline sample data is displayed.</div>}
+      {!loading && !error && patterns.length === 0 && <p className="text-sm text-slate-600">The API returned no pattern profiles.</p>}
       {/* Search Input */}
       <div className="relative max-w-md">
         <Search className="w-4 h-4 text-slate-400 absolute left-3.5 top-3.5" />
@@ -83,7 +74,7 @@ export default function PatternsPage() {
       </div>
 
       {/* Patterns Grid */}
-      <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
+      {!loading && !error && patterns.length > 0 && <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
         {filtered.map((pattern) => {
           const size = pattern.train_size ?? pattern.cluster_train_size ?? 0;
           const fraction = pattern.train_fraction ?? pattern.cluster_train_fraction ?? 0;
@@ -153,9 +144,9 @@ export default function PatternsPage() {
             </div>
           );
         })}
-      </div>
+      </div>}
 
-      {filtered.length === 0 && (
+      {!loading && !error && filtered.length === 0 && (
         <div className="text-center py-12 bg-white rounded-xl border border-slate-200">
           <p className="text-slate-500 text-sm">No presentation patterns matched &ldquo;{search}&rdquo;.</p>
         </div>
