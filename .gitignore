@@ -35,3 +35,5 @@ __pycache__/
 # Local review and assignment exports
 reports/manual_review/*.csv
 reports/results/test_assignments.csv
+
+*.tsbuildinfo
