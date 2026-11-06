@@ -18,4 +18,4 @@
 - **Label Status:** PROVISIONAL (Human review pending per Project Heuristic H3)
 - **Active Deviations:** DEVIATION-01 (stability threshold fallback)
 - **Dataset SHA-256:** `a92cb78569f460606661ee7da50c92305b60d0fac2be4b06c8d2de0f234612d4`
-- **Updated:** 2026-11-04T00:35:00Z
+- **Updated:** 2026-11-06T10:02:00Z

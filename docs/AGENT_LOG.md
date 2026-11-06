@@ -241,3 +241,20 @@ This log is APPEND-ONLY. Each entry records the UTC timestamp, phase, commands r
   - Raw dataset SHA-256 confirmed unchanged across all 10 gates.
 - **Blockers:** None.
 - **Deviations:** None.
+
+
+### [2026-11-06T10:02:00Z] Pre-Submission Scientific Metric Formatting Correction & Smoke Test
+- **Status:** PASS
+- **Commands run:**
+  - `node app/frontend/node_modules/typescript/bin/tsc -p app/frontend/tsconfig.json --noEmit` -> Passed (Code 0, 0 type errors).
+  - `npm --prefix app/frontend run lint` -> Passed (Code 0, "✔ No ESLint warnings or errors").
+  - `npm --prefix app/frontend run build` -> Passed (Code 0, production bundle compiled and 9 static pages prerendered).
+  - Headless Chrome `/evaluation` CDP smoke test -> Passed (Exit code 0, 0 console errors, cards and tables verified).
+  - `pytest tests -v` -> Passed (40 passed in 9.62s).
+- **Key numbers & Verification:**
+  - `app/frontend/src/types/api.ts` updated with nested `permutation_null` and `bootstrap_ci` interfaces for `specialty_evaluation` and `dx_group_evaluation`.
+  - `app/frontend/src/app/evaluation/page.tsx` updated with `fmtNum` and `fmtCI` helpers that strictly render `"N/A"` for null, undefined, or missing values instead of converting to zero (`?? 0`).
+  - Rendered live values confirmed from artifacts: Specialty null p95 = `0.0240`, bootstrap 95% CI = `[0.1142, 0.2351]`; Dx group null p95 = `0.0745`, bootstrap 95% CI = `[0.1371, 0.4708]`.
+  - Preserved uncommitted state per user instruction; no git commit, push, or merge performed.
+- **Blockers:** None.
+- **Deviations:** None.
