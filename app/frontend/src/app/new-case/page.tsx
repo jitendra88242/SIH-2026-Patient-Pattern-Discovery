@@ -69,9 +69,9 @@ export default function NewCasePage() {
         ros: ros,
       });
 
-      // Save to sessionStorage for /results page display
+      // Save only ephemeral mathematical result to sessionStorage for /results visualization.
+      // Patient input text is never saved to sessionStorage, localStorage, or cookies.
       sessionStorage.setItem("last_match_result", JSON.stringify(result));
-      sessionStorage.setItem("last_match_inputs", JSON.stringify({ cc, hpi, ros }));
       router.push("/results");
     } catch (err: unknown) {
       const msg = err instanceof Error ? err.message : "Error connecting to matching service";
@@ -99,7 +99,7 @@ export default function NewCasePage() {
       <div className="bg-slate-50 border border-slate-200 rounded-xl p-4 space-y-2">
         <div className="flex items-center gap-1.5 text-xs font-bold text-slate-700 uppercase tracking-wider">
           <Sparkles className="w-3.5 h-3.5 text-emerald-600" />
-          <span>Hackathon Demo Presets (Click to load sample case)</span>
+          <span>Synthetic Demo Presets (Illustrative Mock Cases &bull; Not Real Patient Records)</span>
         </div>
         <div className="flex flex-wrap gap-2">
           {PRESET_CASES.map((preset) => (

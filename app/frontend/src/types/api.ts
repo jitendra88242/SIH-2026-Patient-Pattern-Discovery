@@ -96,17 +96,49 @@ export interface EvaluationResponse {
         ari: number;
         nmi: number;
         majority_purity: number;
-        permutation_null_mean_ari: number;
-        permutation_null_p95_ari: number;
-        strictly_exceeds_null_p95: boolean;
-        bootstrap_95ci_ari: [number, number];
-        bootstrap_95ci_purity: [number, number];
+        silhouette?: number | null;
+        permutation_null?: {
+          n_permutations: number;
+          purity_mean: number;
+          purity_p95: number;
+          empirical_p_purity: number;
+          ari_mean: number;
+          ari_p95: number;
+          empirical_p_ari: number;
+          nmi_mean: number;
+          nmi_p95: number;
+        };
+        bootstrap_ci?: {
+          n_bootstraps: number;
+          purity_ci95: [number, number];
+          ari_ci95: [number, number];
+          nmi_ci95: [number, number];
+        };
       };
       dx_group_evaluation: {
         n: number;
         purity: number;
         ari: number;
         nmi: number;
+        majority_purity?: number;
+        silhouette?: number | null;
+        permutation_null?: {
+          n_permutations: number;
+          purity_mean: number;
+          purity_p95: number;
+          empirical_p_purity: number;
+          ari_mean: number;
+          ari_p95: number;
+          empirical_p_ari: number;
+          nmi_mean: number;
+          nmi_p95: number;
+        };
+        bootstrap_ci?: {
+          n_bootstraps: number;
+          purity_ci95: [number, number];
+          ari_ci95: [number, number];
+          nmi_ci95: [number, number];
+        };
       };
     };
   };
@@ -116,6 +148,7 @@ export interface EvaluationResponse {
     specialty_purity: number;
     dx_ari: number;
     dx_purity: number;
+    silhouette?: number | null;
   }>;
   template_confound: {
     ari_clusters_vs_headers: number;

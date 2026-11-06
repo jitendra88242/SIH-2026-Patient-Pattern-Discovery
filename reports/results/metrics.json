@@ -7,8 +7,8 @@
     "seed": 42,
     "n_perm_completed": 100,
     "n_boot_completed": 100,
-    "runtime_seconds": 6.61,
-    "timestamp_utc": "2026-11-03T12:44:19.289682+00:00"
+    "runtime_seconds": 6.94,
+    "timestamp_utc": "2026-11-05T10:33:53.900751+00:00"
   },
   "baseline_comparison": {
     "rule_baseline_k13": {
@@ -56,8 +56,10 @@
           "n_permutations": 100,
           "purity_mean": 0.2821,
           "purity_p95": 0.3125,
+          "empirical_p_purity": 0.0099,
           "ari_mean": 0.0013,
           "ari_p95": 0.024,
+          "empirical_p_ari": 0.0099,
           "nmi_mean": 0.2611,
           "nmi_p95": 0.2846
         },
@@ -89,8 +91,10 @@
           "n_permutations": 100,
           "purity_mean": 0.4006,
           "purity_p95": 0.4561,
+          "empirical_p_purity": 0.0594,
           "ari_mean": 0.0045,
           "ari_p95": 0.0745,
+          "empirical_p_ari": 0.0594,
           "nmi_mean": 0.5065,
           "nmi_p95": 0.5596
         },
@@ -126,8 +130,10 @@
           "n_permutations": 100,
           "purity_mean": 0.2199,
           "purity_p95": 0.2379,
+          "empirical_p_purity": 0.0099,
           "ari_mean": -0.0007,
           "ari_p95": 0.0099,
+          "empirical_p_ari": 0.0099,
           "nmi_mean": 0.2069,
           "nmi_p95": 0.224
         },
@@ -159,8 +165,10 @@
           "n_permutations": 100,
           "purity_mean": 0.2999,
           "purity_p95": 0.3528,
+          "empirical_p_purity": 0.0099,
           "ari_mean": 0.004,
           "ari_p95": 0.0522,
+          "empirical_p_ari": 0.0099,
           "nmi_mean": 0.3022,
           "nmi_p95": 0.362
         },
@@ -192,12 +200,12 @@
       "silhouette": 0.6493
     },
     "A2_CC_HPI": {
-      "description": "presentation_text",
-      "specialty_ari": 0.1593,
-      "specialty_purity": 0.4464,
-      "dx_ari": 0.1508,
-      "dx_purity": 0.4848,
-      "silhouette": 0.0947
+      "description": "CC + HPI (excluding ROS)",
+      "specialty_ari": 0.0954,
+      "specialty_purity": 0.4107,
+      "dx_ari": 0.1233,
+      "dx_purity": 0.5152,
+      "silhouette": 0.1097
     },
     "A3_Primary_CC_HPI_ROS": {
       "description": "Primary: CC + HPI + ROS (presentation_text)",

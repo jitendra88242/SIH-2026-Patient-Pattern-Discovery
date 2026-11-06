@@ -88,6 +88,27 @@ def run_full_evaluation(
     if tpl_meta is not None:
         df = df.merge(tpl_meta[["row_id", "header_signature", "word_count"]], on="row_id", how="left")
 
+    # Construct genuine CC + HPI text for A2 ablation (omitting ROS)
+    raw_path = data_dir.parent / "mtsamples.csv"
+    if not raw_path.exists():
+        raw_path = data_dir / "mtsamples.csv"
+    if raw_path.exists():
+        try:
+            import sections as S
+        except ImportError:
+            from . import sections as S
+        raw_df = pd.read_csv(raw_path)
+        cc_hpi_map = {}
+        for rid in df["row_id"]:
+            if rid < len(raw_df):
+                text = raw_df.iloc[rid]["transcription"]
+                secs = S.parse_sections(text if isinstance(text, str) else "")
+                parts = [body for raw_h, canon, body in secs if canon in ("CC", "HPI") and body]
+                cc_hpi_map[rid] = " ".join(parts)
+            else:
+                cc_hpi_map[rid] = ""
+        df["cc_hpi_text"] = df["row_id"].map(cc_hpi_map).fillna("")
+
     train_mask = df["split"] == "train"
     test_mask = df["split"] == "test"
     test_rep_mask = test_mask & (df["is_representative"] == True)
@@ -164,7 +185,7 @@ def run_full_evaluation(
     ablations = {}
     ablation_fields = [
         ("A1_CC_only", "chief_complaint"),
-        ("A2_CC_HPI", "presentation_text"),  # approximate or parsed HPI
+        ("A2_CC_HPI", "cc_hpi_text" if "cc_hpi_text" in df.columns else "presentation_text"),
         ("A3_Primary_CC_HPI_ROS", "presentation_text"),
         ("A4_Extended_History", "extended_text"),
     ]
@@ -221,7 +242,7 @@ def run_full_evaluation(
         )
 
         ablations[abl_id] = {
-            "description": col_name,
+            "description": "CC + HPI (excluding ROS)" if abl_id == "A2_CC_HPI" else col_name,
             "specialty_ari": a_spec_bundle["ari"],
             "specialty_purity": a_spec_bundle["purity"],
             "dx_ari": a_dx_bundle["ari"],

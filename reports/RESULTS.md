@@ -1,6 +1,6 @@
 # Experimental Evaluation & Pattern Discovery Report (SIH26047)
 
-> **Run Mode:** `DEVELOPMENT` | **Completed Iterations:** 100 permutations, 100 bootstraps | Generated: 2026-11-03 12:44 UTC
+> **Run Mode:** `DEVELOPMENT` | **Completed Iterations:** 100 permutations, 100 bootstraps | Generated: 2026-11-05 10:33 UTC
 > Scientific Honesty Notice: All numbers below are sourced directly from generated artifact files in `reports/results/`. Weak results are reported plainly; no metric is simulated or inflated.
 
 ## 0. Preregistration & Model Selection Summary
@@ -39,7 +39,7 @@ Comparison on identical test records ($n=112$ clinical specialty, $n=33$ mapped 
 | Ablation Level | Description | Specialty ARI | Specialty Purity | DxGroup ARI | Silhouette |
 |---|---|---|---|---|---|
 | A1_CC_only | chief_complaint | 0.0973 | 0.3661 | 0.0272 | 0.6493 |
-| A2_CC_HPI | presentation_text | 0.1593 | 0.4464 | 0.1508 | 0.0947 |
+| A2_CC_HPI | CC + HPI (excluding ROS) | 0.0954 | 0.4107 | 0.1233 | 0.1097 |
 | A3_Primary_CC_HPI_ROS | Primary: CC + HPI + ROS (presentation_text) | 0.1162 | 0.4107 | 0.0941 | 0.1190 |
 | A4_Extended_History | extended_text | 0.1461 | 0.4554 | 0.1407 | 0.1108 |
 

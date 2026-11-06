@@ -6,21 +6,19 @@ import {
   CheckCircle2,
   AlertTriangle,
   ArrowLeft,
+  Info,
   Tag,
   HelpCircle,
   Stethoscope,
-  Info,
   ShieldAlert,
 } from "lucide-react";
 import { MatchResponse } from "../../types/api";
 
 export default function ResultsPage() {
   const [result, setResult] = useState<MatchResponse | null>(null);
-  const [inputs, setInputs] = useState<{ cc: string; hpi: string; ros: string } | null>(null);
 
   useEffect(() => {
     const rawResult = sessionStorage.getItem("last_match_result");
-    const rawInputs = sessionStorage.getItem("last_match_inputs");
     if (rawResult) {
       try {
         setResult(JSON.parse(rawResult));
@@ -28,72 +26,23 @@ export default function ResultsPage() {
         console.error("Failed to parse stored match result", e);
       }
     }
-    if (rawInputs) {
-      try {
-        setInputs(JSON.parse(rawInputs));
-      } catch (e) {
-        console.error("Failed to parse stored inputs", e);
-      }
-    }
   }, []);
 
-  // Demo fallback if visited directly without intake
-  const res: MatchResponse = result || {
-    status: "confident_match",
-    is_confident_match: true,
-    best_cosine_similarity: 0.7428,
-    h6_calibration_cutoff: 0.4333,
-    similarity_margin: 0.2815,
-    status_explanation: "Best cosine similarity 0.7428 exceeds H6 calibration cutoff 0.4333.",
-    top_patterns: [
-      {
-        rank: 1,
-        pattern_id: 5,
-        display_name: "Pattern 6: coronary, angina, dyspnea, catheterization",
-        cosine_similarity: 0.7428,
-        metric_definition: "Cosine similarity in 30-dim SVD space to cluster centroid. Not a probability.",
-        matched_terms: ["angina", "dyspnea", "chest", "pressure"],
-        corpus_frequent_unentered_terms: ["catheterization", "stent", "infarction", "diaphoresis", "elevation"],
-        corpus_frequency_note: "Frequent terms in training notes for this pattern, absent from current input. Useful for case-taking inquiry.",
-        exemplar_note_ids: [2727, 2699, 2736],
-        cluster_train_size: 178,
-        cluster_train_fraction: 0.133,
-      },
-      {
-        rank: 2,
-        pattern_id: 9,
-        display_name: "Pattern 10: cough, fever, sputum, wheezing",
-        cosine_similarity: 0.4613,
-        metric_definition: "Cosine similarity in 30-dim SVD space to cluster centroid. Not a probability.",
-        matched_terms: ["dyspnea"],
-        corpus_frequent_unentered_terms: ["cough", "fever", "sputum", "wheezing", "rales"],
-        corpus_frequency_note: "Frequent terms in training notes for this pattern, absent from current input. Useful for case-taking inquiry.",
-        exemplar_note_ids: [3612, 3650, 3688],
-        cluster_train_size: 122,
-        cluster_train_fraction: 0.0912,
-      },
-      {
-        rank: 3,
-        pattern_id: 4,
-        display_name: "Pattern 5: spine, flexion, lumbar, paresthesias",
-        cosine_similarity: 0.2819,
-        metric_definition: "Cosine similarity in 30-dim SVD space to cluster centroid. Not a probability.",
-        matched_terms: [],
-        corpus_frequent_unentered_terms: ["spine", "lumbar", "flexion", "paresthesias"],
-        corpus_frequency_note: "Frequent terms in training notes for this pattern, absent from current input. Useful for case-taking inquiry.",
-        exemplar_note_ids: [3900, 4018, 204],
-        cluster_train_size: 212,
-        cluster_train_fraction: 0.1584,
-      },
-    ],
-    disclaimer: "Exploratory decision-support prototype. Exploratory pattern match, not a diagnosis. Out-of-scope: disease prediction, diagnosis, triage.",
-    model_metadata: {
-      run_id: "tfidf_svd_30_kmeans_k_10",
-      feature_set: "presentation_text (CC + HPI + ROS)",
-      n_clusters: 10,
-      representation: "TF-IDF + TruncatedSVD(30) + L2 Normalization",
-    },
-  };
+  if (!result) {
+    return (
+      <div className="max-w-3xl mx-auto bg-white rounded-xl border border-slate-200 p-8 space-y-4">
+        <h1 className="text-xl font-bold text-slate-900">No matching result available</h1>
+        <p className="text-sm text-slate-600">
+          This page only displays a result returned by the live matching API. Submit a case first; no sample or fabricated result is shown here.
+        </p>
+        <Link href="/new-case" className="inline-flex items-center px-4 py-2 rounded-lg bg-emerald-600 text-white text-sm font-semibold">
+          Go to Case Intake
+        </Link>
+      </div>
+    );
+  }
+
+  const res = result;
 
   return (
     <div className="max-w-4xl mx-auto space-y-6">
@@ -110,13 +59,6 @@ export default function ResultsPage() {
           Model: {res.model_metadata.run_id}
         </span>
       </div>
-
-      {!result && (
-        <div className="p-3 bg-blue-50 border border-blue-200 rounded-lg text-xs text-blue-800 flex items-center gap-2">
-          <Info className="w-4 h-4 text-blue-600 shrink-0" />
-          <span>Showing sample verification case. Intake a custom case from the New Case page anytime.</span>
-        </div>
-      )}
 
       {/* Match Status Card */}
       <div className="bg-white rounded-2xl border border-slate-200 p-6 shadow-sm space-y-4">
@@ -166,30 +108,6 @@ export default function ResultsPage() {
         </div>
       </div>
 
-      {/* Inputs Summary if available */}
-      {inputs && (
-        <div className="bg-white rounded-xl border border-slate-200 p-4 shadow-sm text-xs space-y-2">
-          <div className="font-bold text-slate-700 uppercase tracking-wider">Submitted Clinical Inputs (Ephemereal)</div>
-          {inputs.cc && (
-            <div>
-              <span className="font-semibold text-slate-600">Chief Complaint:</span>{" "}
-              <span className="text-slate-800">{inputs.cc}</span>
-            </div>
-          )}
-          {inputs.hpi && (
-            <div>
-              <span className="font-semibold text-slate-600">HPI:</span>{" "}
-              <span className="text-slate-800">{inputs.hpi}</span>
-            </div>
-          )}
-          {inputs.ros && (
-            <div>
-              <span className="font-semibold text-slate-600">ROS:</span>{" "}
-              <span className="text-slate-800">{inputs.ros}</span>
-            </div>
-          )}
-        </div>
-      )}
 
       {/* Top 3 Ranked Presentation Patterns */}
       <div className="space-y-4">
