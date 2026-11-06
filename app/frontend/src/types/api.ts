@@ -116,6 +116,7 @@ export interface EvaluationResponse {
     specialty_purity: number;
     dx_ari: number;
     dx_purity: number;
+    silhouette?: number | null;
   }>;
   template_confound: {
     ari_clusters_vs_headers: number;

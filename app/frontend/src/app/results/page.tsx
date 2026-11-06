@@ -16,23 +16,14 @@ import { MatchResponse } from "../../types/api";
 
 export default function ResultsPage() {
   const [result, setResult] = useState<MatchResponse | null>(null);
-  const [inputs, setInputs] = useState<{ cc: string; hpi: string; ros: string } | null>(null);
 
   useEffect(() => {
     const rawResult = sessionStorage.getItem("last_match_result");
-    const rawInputs = sessionStorage.getItem("last_match_inputs");
     if (rawResult) {
       try {
         setResult(JSON.parse(rawResult));
       } catch (e) {
         console.error("Failed to parse stored match result", e);
-      }
-    }
-    if (rawInputs) {
-      try {
-        setInputs(JSON.parse(rawInputs));
-      } catch (e) {
-        console.error("Failed to parse stored inputs", e);
       }
     }
   }, []);
@@ -117,30 +108,6 @@ export default function ResultsPage() {
         </div>
       </div>
 
-      {/* Inputs Summary if available */}
-      {inputs && (
-        <div className="bg-white rounded-xl border border-slate-200 p-4 shadow-sm text-xs space-y-2">
-          <div className="font-bold text-slate-700 uppercase tracking-wider">Submitted Clinical Inputs (Ephemereal)</div>
-          {inputs.cc && (
-            <div>
-              <span className="font-semibold text-slate-600">Chief Complaint:</span>{" "}
-              <span className="text-slate-800">{inputs.cc}</span>
-            </div>
-          )}
-          {inputs.hpi && (
-            <div>
-              <span className="font-semibold text-slate-600">HPI:</span>{" "}
-              <span className="text-slate-800">{inputs.hpi}</span>
-            </div>
-          )}
-          {inputs.ros && (
-            <div>
-              <span className="font-semibold text-slate-600">ROS:</span>{" "}
-              <span className="text-slate-800">{inputs.ros}</span>
-            </div>
-          )}
-        </div>
-      )}
 
       {/* Top 3 Ranked Presentation Patterns */}
       <div className="space-y-4">

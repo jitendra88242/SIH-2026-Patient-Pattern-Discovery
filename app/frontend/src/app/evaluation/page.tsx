@@ -55,8 +55,33 @@ export default function EvaluationPage() {
         </div>
       </section>
       <section className="rounded-xl border border-slate-200 bg-white p-5 space-y-3">
-        <h2 className="font-semibold">Ablations (as recorded in the evaluation artifact)</h2>
-        <pre className="overflow-x-auto whitespace-pre-wrap text-xs text-slate-700">{JSON.stringify(data.ablations, null, 2)}</pre>
+        <h2 className="font-semibold text-slate-900">Ablation Suite (Loaded from Evaluation Artifact)</h2>
+        <div className="overflow-x-auto">
+          <table className="w-full text-left text-sm">
+            <thead className="bg-slate-50 text-xs text-slate-600 font-semibold border-b border-slate-200">
+              <tr>
+                <th className="p-3">Ablation Level</th>
+                <th className="p-3">Input Text Scope</th>
+                <th className="p-3">Specialty ARI</th>
+                <th className="p-3">Specialty Purity</th>
+                <th className="p-3">DxGroup ARI</th>
+                <th className="p-3">Silhouette</th>
+              </tr>
+            </thead>
+            <tbody className="divide-y divide-slate-100 text-slate-700 text-xs">
+              {Object.entries(data.ablations).map(([key, abl]) => (
+                <tr key={key} className={key.includes("Primary") ? "bg-emerald-50/50 font-medium text-emerald-950" : ""}>
+                  <td className="p-3 font-mono">{key}</td>
+                  <td className="p-3">{abl.description}</td>
+                  <td className="p-3 font-mono">{abl.specialty_ari.toFixed(4)}</td>
+                  <td className="p-3 font-mono">{abl.specialty_purity.toFixed(4)}</td>
+                  <td className="p-3 font-mono">{abl.dx_ari.toFixed(4)}</td>
+                  <td className="p-3 font-mono">{abl.silhouette !== null && abl.silhouette !== undefined ? abl.silhouette.toFixed(4) : "N/A"}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
       </section>
       <p className="text-xs text-slate-500">This page displays artifact values without claiming statistical validity. Confidence intervals, permutation inference, ablation definitions and confound analysis still require independent review.</p>
     </div>
