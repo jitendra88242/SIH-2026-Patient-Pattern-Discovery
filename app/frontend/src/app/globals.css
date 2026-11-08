@@ -3,8 +3,14 @@
 @tailwind utilities;
 
 :root {
-  --background: #f8fafc;
+  --background: #f4f7f8;
   --foreground: #0f172a;
+  color-scheme: light;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 7.5rem;
 }
 
 body {
@@ -13,3 +19,11 @@ body {
   font-feature-settings: "rlig" 1, "calt" 1;
 }
 
+::selection {
+  background: rgb(52 211 153 / 25%);
+  color: #022c22;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+}
