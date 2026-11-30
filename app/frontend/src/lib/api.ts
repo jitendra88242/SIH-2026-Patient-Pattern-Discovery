@@ -3,9 +3,14 @@ import {
   MatchResponse,
   EvaluationResponse,
   PatternProfile,
+  Latent3DResponse,
 } from "../types/api";
 
-const API_BASE = process.env.NEXT_PUBLIC_API_URL || "http://localhost:8000";
+const API_BASE =
+  process.env.NEXT_PUBLIC_API_URL ||
+  (typeof window !== "undefined" && window.location.hostname === "127.0.0.1"
+    ? "http://127.0.0.1:8000"
+    : "http://localhost:8000");
 
 export async function fetchHealth(): Promise<{ status: string; artifacts_loaded: boolean; disclaimer: string }> {
   const res = await fetch(`${API_BASE}/api/health`, { cache: "no-store" });
@@ -43,6 +48,12 @@ export async function fetchAuditSummary(): Promise<{ title: string; markdown_con
   return res.json();
 }
 
+export async function fetchLatent3D(): Promise<Latent3DResponse> {
+  const res = await fetch(`${API_BASE}/api/latent-3d`, { cache: "no-store" });
+  if (!res.ok) throw new Error(`Latent 3D fetch failed with status ${res.status}`);
+  return res.json();
+}
+
 export async function matchCase(data: {
   chief_complaint: string;
   hpi: string;
@@ -59,4 +70,3 @@ export async function matchCase(data: {
   }
   return res.json();
 }
-

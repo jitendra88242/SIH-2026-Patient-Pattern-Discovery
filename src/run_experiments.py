@@ -18,6 +18,7 @@ from typing import Any
 
 import joblib
 import numpy as np
+import sklearn
 import pandas as pd
 from sklearn.cluster import HDBSCAN, AgglomerativeClustering, KMeans
 from sklearn.decomposition import TruncatedSVD
@@ -433,7 +434,7 @@ def run_experiment_grid(config_path: Path, out_dir: Path, models_dir: Path) -> d
         "seed": seed,
         "run_mode": cfg["manifest"]["run_mode"],
         "python_version": platform.python_version(),
-        "scikit_learn_version": pd.__name__,  # library indicator
+        "scikit_learn_version": sklearn.__version__,
     }
     with open(models_dir / "manifest.json", "w", encoding="utf-8") as f:
         json.dump(manifest, f, indent=2)

@@ -13,6 +13,7 @@ from app.backend.main import (
     get_overview,
     list_patterns,
     get_pattern_detail,
+    get_latent_3d,
     get_evaluation,
     get_audit_summary,
     match_case,
@@ -29,6 +30,7 @@ def test_routes_registered_on_app():
         "/api/overview",
         "/api/patterns",
         "/api/patterns/{pattern_id}",
+        "/api/latent-3d",
         "/api/evaluation",
         "/api/audit-summary",
         "/api/match",
@@ -42,7 +44,7 @@ def test_health_endpoint():
     data = get_health()
     assert data["status"] == "healthy"
     assert data["artifacts_loaded"] is True
-    assert "models_directory" in data
+    assert "models_directory" not in data  # no local path disclosure
     assert data["disclaimer"] == DISCLAIMER
 
 
@@ -80,6 +82,20 @@ def test_patterns_endpoints():
         get_pattern_detail(999)
     assert exc_info.value.status_code == 404
     assert "not found" in exc_info.value.detail.lower()
+
+
+def test_latent_3d_endpoint():
+    """Verify /api/latent-3d returns genuine PCA projection of 30D representations."""
+    data = get_latent_3d()
+    assert "method" in data
+    assert "explained_variance_ratio" in data
+    assert len(data["centroids"]) == 10
+    assert len(data["points"]) == 340
+    assert data["disclaimer"] == DISCLAIMER
+    p0 = data["points"][0]
+    assert "x" in p0 and "y" in p0 and "z" in p0
+    assert "cluster_id" in p0
+    assert "cosine_sim" in p0
 
 
 def test_evaluation_endpoint():

@@ -1,0 +1,7 @@
+{
+  "h6_cutoff": 0.4333,
+  "train_sim_mean": 0.6461,
+  "train_sim_median": 0.6608,
+  "train_sim_p5": 0.4333,
+  "train_sim_p25": 0.5746
+}

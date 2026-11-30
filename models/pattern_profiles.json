@@ -1,0 +1,202 @@
+{
+  "0": {
+    "pattern_id": 0,
+    "display_name": "Pattern 1: circumcision, otitis, congestion, mom",
+    "top_terms": [
+      "circumcision",
+      "otitis",
+      "congestion",
+      "mom",
+      "acting",
+      "feeding"
+    ],
+    "train_size": 110,
+    "train_fraction": 0.0822,
+    "exemplar_row_ids": [
+      4595,
+      1948,
+      1884
+    ],
+    "mean_cosine_similarity": 0.6582
+  },
+  "1": {
+    "pattern_id": 1,
+    "display_name": "Pattern 2: respect, suicidal, epilepsy, paranoid",
+    "top_terms": [
+      "respect",
+      "suicidal",
+      "epilepsy",
+      "paranoid",
+      "drugs",
+      "thoughts"
+    ],
+    "train_size": 165,
+    "train_fraction": 0.1233,
+    "exemplar_row_ids": [
+      4158,
+      1776,
+      2802
+    ],
+    "mean_cosine_similarity": 0.6595
+  },
+  "2": {
+    "pattern_id": 2,
+    "display_name": "Pattern 3: aphasia, toilet, altered, staff",
+    "top_terms": [
+      "aphasia",
+      "toilet",
+      "altered",
+      "staff",
+      "emergency",
+      "intubated"
+    ],
+    "train_size": 155,
+    "train_fraction": 0.1158,
+    "exemplar_row_ids": [
+      4433,
+      3855,
+      4155
+    ],
+    "mean_cosine_similarity": 0.6143
+  },
+  "3": {
+    "pattern_id": 3,
+    "display_name": "Pattern 4: l4, epidural, l3, nerve",
+    "top_terms": [
+      "l4",
+      "epidural",
+      "l3",
+      "nerve",
+      "l5",
+      "dog"
+    ],
+    "train_size": 129,
+    "train_fraction": 0.0964,
+    "exemplar_row_ids": [
+      3104,
+      2305,
+      2177
+    ],
+    "mean_cosine_similarity": 0.6638
+  },
+  "4": {
+    "pattern_id": 4,
+    "display_name": "Pattern 5: congestive, ventricular, aortic, standpoint",
+    "top_terms": [
+      "congestive",
+      "ventricular",
+      "aortic",
+      "standpoint",
+      "catheterization",
+      "fibrillation"
+    ],
+    "train_size": 159,
+    "train_fraction": 0.1188,
+    "exemplar_row_ids": [
+      4903,
+      4538,
+      4685
+    ],
+    "mean_cosine_similarity": 0.6487
+  },
+  "5": {
+    "pattern_id": 5,
+    "display_name": "Pattern 6: gravida, grafting, septal, para",
+    "top_terms": [
+      "gravida",
+      "grafting",
+      "septal",
+      "para",
+      "nose",
+      "femoral"
+    ],
+    "train_size": 135,
+    "train_fraction": 0.1009,
+    "exemplar_row_ids": [
+      3978,
+      3436,
+      4582
+    ],
+    "mean_cosine_similarity": 0.5867
+  },
+  "6": {
+    "pattern_id": 6,
+    "display_name": "Pattern 7: sugars, dietary, cholesterol, lot",
+    "top_terms": [
+      "sugars",
+      "dietary",
+      "cholesterol",
+      "lot",
+      "really",
+      "concerns"
+    ],
+    "train_size": 112,
+    "train_fraction": 0.0837,
+    "exemplar_row_ids": [
+      1366,
+      3288,
+      3302
+    ],
+    "mean_cosine_similarity": 0.6952
+  },
+  "7": {
+    "pattern_id": 7,
+    "display_name": "Pattern 8: nodosum, uterus, carcinoma, cmv",
+    "top_terms": [
+      "nodosum",
+      "uterus",
+      "carcinoma",
+      "cmv",
+      "endometrial",
+      "metastatic"
+    ],
+    "train_size": 112,
+    "train_fraction": 0.0837,
+    "exemplar_row_ids": [
+      4508,
+      3174,
+      3135
+    ],
+    "mean_cosine_similarity": 0.6364
+  },
+  "8": {
+    "pattern_id": 8,
+    "display_name": "Pattern 9: ros, reporting, orthopnea, pancreatic",
+    "top_terms": [
+      "ros",
+      "reporting",
+      "orthopnea",
+      "pancreatic",
+      "constipation",
+      "quadrant"
+    ],
+    "train_size": 203,
+    "train_fraction": 0.1517,
+    "exemplar_row_ids": [
+      4337,
+      119,
+      3849
+    ],
+    "mean_cosine_similarity": 0.6585
+  },
+  "9": {
+    "pattern_id": 9,
+    "display_name": "Pattern 10: bunion, neuropsychological, hallux, shoes",
+    "top_terms": [
+      "bunion",
+      "neuropsychological",
+      "hallux",
+      "shoes",
+      "correction",
+      "desires"
+    ],
+    "train_size": 58,
+    "train_fraction": 0.0433,
+    "exemplar_row_ids": [
+      2304,
+      1195,
+      1854
+    ],
+    "mean_cosine_similarity": 0.6415
+  }
+}
