@@ -74,3 +74,31 @@ def test_matcher_on_held_out_test_notes():
     assert conf_count >= 15, f"Expected majority confident matches, got {conf_count}/20"
     assert min(sims) > 0.0, "Cosine similarities should be positive in SVD space"
 
+
+
+# --- Regression tests: term matching must be token-level, never substring ---
+from src.matcher import find_matched_terms  # noqa: E402
+
+
+def test_stopwords_do_not_match_clinical_terms():
+    tokens = set("please see me about it on the day".split())
+    terms = ["circumcision", "otitis", "congestion", "constipation", "concerns"]
+    assert find_matched_terms(terms, tokens) == []
+
+
+def test_whole_token_matches_only():
+    tokens = {"congestion", "cough", "pain"}
+    assert find_matched_terms(["congestion", "otitis", "pain"], tokens) == ["congestion", "pain"]
+    # substring of a term must not match
+    assert find_matched_terms(["congestive"], {"congest"}) == []
+
+
+def test_short_tokens_ignored():
+    assert find_matched_terms(["ros", "l4"], {"ro", "l4"}) == []
+
+
+def test_matcher_output_has_no_stopword_matches():
+    matcher = PatternMatcher(ROOT / "models")
+    res = matcher.match(chief_complaint="please see me about it on the day")
+    for p in res["top_patterns"]:
+        assert not set(p["matched_terms"]) & {"circumcision", "otitis", "congestion"}

@@ -35,6 +35,12 @@ export interface MatchResponse {
   similarity_margin: number;
   status_explanation: string;
   top_patterns: MatchedPattern[];
+  normalization?: {
+    applied: boolean;
+    enough_symptom_evidence?: boolean;
+    recognized_concepts: { concept: string; matched_phrase: string; negated: boolean }[];
+    note: string;
+  };
   disclaimer: string;
   model_metadata: {
     run_id: string;
@@ -55,7 +61,6 @@ export interface OverviewResponse {
     baseline_specialty_purity: number;
     model_specialty_ari: number;
     model_specialty_purity: number;
-    relative_ari_gain: string;
     model_dx_ari: number;
     model_dx_purity: number;
     h6_no_confident_match_cutoff: number;
@@ -157,4 +162,38 @@ export interface EvaluationResponse {
     conclusion: string;
   };
   sensitivity: Record<string, unknown>;
+}
+
+export interface LatentPoint {
+  id: number;
+  cluster_id: number;
+  pattern_name: string;
+  x: number;
+  y: number;
+  z: number;
+  cosine_sim: number;
+  is_confident: boolean;
+  margin: number;
+}
+
+export interface LatentCentroid {
+  cluster_id: number;
+  pattern_name: string;
+  x: number;
+  y: number;
+  z: number;
+  train_size: number;
+  train_fraction: number;
+  top_terms: string[];
+}
+
+export interface Latent3DResponse {
+  method: string;
+  explained_variance_ratio: number[];
+  total_explained_variance: number;
+  n_points: number;
+  n_centroids: number;
+  centroids: LatentCentroid[];
+  points: LatentPoint[];
+  disclaimer?: string;
 }

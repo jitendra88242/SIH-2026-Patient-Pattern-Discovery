@@ -32,11 +32,18 @@ ROOT = Path(__file__).resolve().parents[2]
 if str(ROOT) not in sys.path:
     sys.path.insert(0, str(ROOT))
 
+# Ensure local .venv site-packages is in sys.path if running under external Python
+venv_site = ROOT / ".venv" / "Lib" / "site-packages"
+if venv_site.exists() and str(venv_site) not in sys.path:
+    sys.path.insert(0, str(venv_site))
+
 try:
     from src.matcher import PatternMatcher, DISCLAIMER
-except ImportError:
+except ImportError as e:
     PatternMatcher = None
+    artifact_error_message = f"Failed to import PatternMatcher: {e}. Check Python environment dependencies."
     DISCLAIMER = "Exploratory decision-support prototype. Exploratory pattern match, not a diagnosis."
+    print(f"Warning: {artifact_error_message}")
 
 MODELS_DIR = ROOT / "models"
 REPORTS_DIR = ROOT / "reports" / "results"
@@ -49,7 +56,14 @@ artifact_error_message: str | None = None
 def get_matcher() -> PatternMatcher | None:
     """Retrieve or lazily initialize the singleton PatternMatcher instance."""
     global matcher_instance, artifact_error_message
-    if matcher_instance is None and PatternMatcher is not None:
+    if matcher_instance is None:
+        if PatternMatcher is None:
+            if not artifact_error_message:
+                artifact_error_message = (
+                    "PatternMatcher module could not be imported. "
+                    "Ensure virtual environment dependencies are installed."
+                )
+            return None
         try:
             if (MODELS_DIR / "manifest.json").exists():
                 matcher_instance = PatternMatcher(MODELS_DIR)
@@ -62,7 +76,11 @@ def get_matcher() -> PatternMatcher | None:
                 )
         except Exception as e:
             matcher_instance = None
-            artifact_error_message = f"Error loading model artifacts: {str(e)}"
+            artifact_error_message = (
+                f"Model artifacts could not be loaded ({type(e).__name__}: {e}). "
+                "Check the server logs."
+            )
+            print(f"Artifact load error: {type(e).__name__}: {e}")
     return matcher_instance
 
 
@@ -131,7 +149,6 @@ def get_health():
         "status": "healthy" if artifacts_ready else "degraded",
         "artifacts_loaded": artifacts_ready,
         "error": artifact_error_message,
-        "models_directory": str(MODELS_DIR),
         "disclaimer": DISCLAIMER,
     }
 
@@ -167,7 +184,6 @@ def get_overview():
             "baseline_specialty_purity": base["specialty_purity"],
             "model_specialty_ari": model["specialty_ari"],
             "model_specialty_purity": model["specialty_purity"],
-            "relative_ari_gain": f"+{100*(model['specialty_ari'] - base['specialty_ari'])/base['specialty_ari']:.1f}%",
             "model_dx_ari": model["dx_ari"],
             "model_dx_purity": model["dx_purity"],
             "h6_no_confident_match_cutoff": manifest_data.get("h6_no_confident_match_cutoff"),
@@ -221,6 +237,25 @@ def get_pattern_detail(pattern_id: int):
     }
 
 
+@app.get("/api/latent-3d", tags=["Analytics"])
+def get_latent_3d():
+    """3D PCA projection coordinates of genuine 30D SVD representations (points and centroids).
+
+    Backward-compatible research visualization endpoint. Uses exact precomputed PCA coordinates
+    derived from genuine SVD latent space and test note assignments. No synthetic points.
+    """
+    latent_path = REPORTS_DIR / "latent_3d.json"
+    if not latent_path.exists():
+        raise HTTPException(
+            status_code=status.HTTP_503_SERVICE_UNAVAILABLE,
+            detail="Latent 3D projection artifact missing in reports/results/latent_3d.json.",
+        )
+    with open(latent_path, "r", encoding="utf-8") as f:
+        data = json.load(f)
+    data["disclaimer"] = DISCLAIMER
+    return data
+
+
 @app.get("/api/evaluation", tags=["Analytics"])
 def get_evaluation():
     """Full evaluation metrics: baseline comparison, ablations, sensitivities, nulls, and CIs."""
@@ -249,7 +284,6 @@ def get_audit_summary():
     text = AUDIT_MD_PATH.read_text(encoding="utf-8")
     return {
         "title": "MTSamples Quality & Extraction Audit",
-        "file_path": str(AUDIT_MD_PATH),
         "markdown_content": text,
         "disclaimer": DISCLAIMER,
     }
@@ -283,6 +317,10 @@ def match_case(req: MatchRequest):
     except Exception as e:
         raise HTTPException(
             status_code=status.HTTP_500_INTERNAL_SERVER_ERROR,
-            detail=f"Inference error: {str(e)}",
+            detail="Inference failed. Check the server logs.",
         )
 
+
+if __name__ == "__main__":
+    import uvicorn
+    uvicorn.run("app.backend.main:app", host="0.0.0.0", port=8000, reload=False)

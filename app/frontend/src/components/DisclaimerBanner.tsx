@@ -1,24 +1,27 @@
 "use client";
 
 import React from "react";
-import { AlertTriangle, ShieldCheck } from "lucide-react";
+import { AlertCircle, ShieldCheck } from "lucide-react";
 
 export function DisclaimerBanner() {
   return (
-    <div className="w-full bg-amber-500/10 border-b border-amber-500/30 text-amber-900 px-4 py-2.5 text-xs sm:text-sm font-medium">
-      <div className="max-w-7xl mx-auto flex items-center justify-between gap-3">
-        <div className="flex items-center gap-2">
-          <AlertTriangle className="w-4 h-4 text-amber-600 shrink-0" />
-          <span>
-            <strong>RESEARCH PROTOTYPE ONLY:</strong> Exploratory clinical pattern discovery, NOT a diagnostic system. Out of scope: disease prediction, diagnosis, triage, or clinical claims. MTSamples data contains allopathic notes without AYUSH clinical concepts.
-          </span>
+    <aside
+      role="note"
+      aria-label="Clinical Research Disclaimer"
+      className="w-full border-b border-amber-200/90 bg-amber-50/90 px-4 py-2.5 text-xs text-amber-950 dark:border-amber-900/40 dark:bg-amber-950/20 dark:text-amber-200"
+    >
+      <div className="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-3 sm:px-4">
+        <div className="flex items-start sm:items-center gap-2">
+          <AlertCircle className="mt-0.5 sm:mt-0 h-4 w-4 shrink-0 text-amber-600 dark:text-amber-400" />
+          <p className="leading-relaxed">
+            <span className="font-semibold">Research Decision Support Prototype:</span> Exploratory unsupervised presentation pattern discovery. Not a medical diagnostic system. Similarity scores represent geometric angles in latent space, not clinical probability. MTSamples corpus contains allopathic records without AYUSH-specific longitudinal parameters.
+          </p>
         </div>
-        <div className="hidden md:flex items-center gap-1.5 text-xs bg-amber-200/50 text-amber-800 px-2 py-0.5 rounded border border-amber-300">
-          <ShieldCheck className="w-3.5 h-3.5 text-emerald-600" />
-          <span>Privacy Guaranteed: No text persisted</span>
+        <div className="inline-flex shrink-0 items-center gap-1.5 rounded border border-amber-300/70 bg-amber-100/70 px-2 py-0.5 font-mono text-[11px] font-medium text-amber-900 dark:border-amber-800/60 dark:bg-amber-900/40 dark:text-amber-200">
+          <ShieldCheck className="h-3.5 w-3.5 text-teal-700 dark:text-teal-400" />
+          <span>Zero Client Persistence</span>
         </div>
       </div>
-    </div>
+    </aside>
   );
 }
-
