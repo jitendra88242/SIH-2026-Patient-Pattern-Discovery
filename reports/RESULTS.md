@@ -31,9 +31,9 @@ Comparison on identical test records ($n=112$ clinical specialty, $n=33$ mapped 
   - Specialty Purity 95% CI: [0.3882, 0.5315]
 
 ## 2. Plain-Language Interpretation
-1. **Baseline Outperformance**: Discovered patterns improve Adjusted Rand Index over the rule-based chief-complaint baseline from 0.0797 to 0.1162 (+45.8% relative gain). Incorporating structured narrative HPI and ROS yields more cohesive clinical groups than complaint matching alone.
+1. **Baseline Outperformance**: Discovered patterns improve Adjusted Rand Index over the rule-based chief-complaint baseline from 0.0797 to 0.1162 (+45.8% relative gain). The combined CC + HPI + ROS configuration achieved a higher Specialty ARI than the CC-only configuration in this experiment. However, CC + HPI alone did not improve ARI over CC-only. These comparisons do not establish that any individual feature caused the difference.
 2. **Label Status (Project Heuristic H3)**: Label status is **PROVISIONAL** because human clinical verification of the stratified review pack (`reports/manual_review/manual_review.csv`) is pending human completion. Medical specialty serves as the provisional primary proxy label; `dx_group` serves as an exploratory secondary label. Objective 2 is reported with honest limitations.
-3. **Permutation Significance**: The observed specialty ARI exceeds the 95th percentile permutation null, confirming that the clustering captures non-random clinical structure rather than noise.
+3. **Permutation Significance**: The observed Specialty ARI (0.1162) exceeds the 95th percentile of the reported permutation null (0.0240). This is evidence against that specific permutation null, but does not establish clinical validity or rule out confounding.
 
 ## 3. Preregistered Feature Ablations (A1 to A4)
 | Ablation Level | Description | Specialty ARI | Specialty Purity | DxGroup ARI | Silhouette |
@@ -61,65 +61,55 @@ Comparison on identical test records ($n=112$ clinical specialty, $n=33$ mapped 
 - **ARI(clusters, header_signature):** 0.0007
 - **ARI(clusters, clinical_specialty):** 0.1162
 - **Format-Driven Flag:** `False`
-- **Finding:** Clinical content dominates: Presentation patterns exhibit greater concordance with clinical specialty than with header template format.
+- **Finding:** The reported header-signature ARI is 0.0007, but this single statistic is insufficient to rule out template or reporting-style confounding. The discovered patterns should be treated as exploratory; further confound analysis and human review are required.
 
 ## 6. Discovered Presentation Pattern Profiles
 ### Pattern 1: circumcision, otitis, congestion, mom
 - **Size (Train Notes):** 110 notes (8.2%)
 - **Key Terms:** circumcision, otitis, congestion, mom, acting, feeding
-- **Exemplar Note IDs:** `[4595, 1948, 1884]`
 - **POST-HOC Exemplar Specialties:** Pediatrics - Neonatal, Pediatrics - Neonatal, Consult - History and Phy.
 
 ### Pattern 2: respect, suicidal, epilepsy, paranoid
 - **Size (Train Notes):** 165 notes (12.3%)
 - **Key Terms:** respect, suicidal, epilepsy, paranoid, drugs, thoughts
-- **Exemplar Note IDs:** `[4158, 1776, 2802]`
 - **POST-HOC Exemplar Specialties:** Psychiatry / Psychology, Neurology, Consult - History and Phy.
 
 ### Pattern 3: aphasia, toilet, altered, staff
 - **Size (Train Notes):** 155 notes (11.6%)
 - **Key Terms:** aphasia, toilet, altered, staff, emergency, intubated
-- **Exemplar Note IDs:** `[4433, 3855, 4155]`
 - **POST-HOC Exemplar Specialties:** Emergency Room Reports, Consult - History and Phy., Consult - History and Phy.
 
 ### Pattern 4: l4, epidural, l3, nerve
 - **Size (Train Notes):** 129 notes (9.6%)
 - **Key Terms:** l4, epidural, l3, nerve, l5, dog
-- **Exemplar Note IDs:** `[3104, 2305, 2177]`
 - **POST-HOC Exemplar Specialties:** Orthopedic, Orthopedic, IME-QME-Work Comp etc.
 
 ### Pattern 5: congestive, ventricular, aortic, standpoint
 - **Size (Train Notes):** 159 notes (11.9%)
 - **Key Terms:** congestive, ventricular, aortic, standpoint, catheterization, fibrillation
-- **Exemplar Note IDs:** `[4903, 4538, 4685]`
 - **POST-HOC Exemplar Specialties:** Consult - History and Phy., Cardiovascular / Pulmonary, Cardiovascular / Pulmonary
 
 ### Pattern 6: gravida, grafting, septal, para
 - **Size (Train Notes):** 135 notes (10.1%)
 - **Key Terms:** gravida, grafting, septal, para, nose, femoral
-- **Exemplar Note IDs:** `[3978, 3436, 4582]`
 - **POST-HOC Exemplar Specialties:** General Medicine, Discharge Summary, Consult - History and Phy.
 
 ### Pattern 7: sugars, dietary, cholesterol, lot
 - **Size (Train Notes):** 112 notes (8.4%)
 - **Key Terms:** sugars, dietary, cholesterol, lot, really, concerns
-- **Exemplar Note IDs:** `[1366, 3288, 3302]`
 - **POST-HOC Exemplar Specialties:** SOAP / Chart / Progress Notes, General Medicine, General Medicine
 
 ### Pattern 8: nodosum, uterus, carcinoma, cmv
 - **Size (Train Notes):** 112 notes (8.4%)
 - **Key Terms:** nodosum, uterus, carcinoma, cmv, endometrial, metastatic
-- **Exemplar Note IDs:** `[4508, 3174, 3135]`
 - **POST-HOC Exemplar Specialties:** Hematology - Oncology, Hematology - Oncology, Consult - History and Phy.
 
 ### Pattern 9: ros, reporting, orthopnea, pancreatic
 - **Size (Train Notes):** 203 notes (15.2%)
 - **Key Terms:** ros, reporting, orthopnea, pancreatic, constipation, quadrant
-- **Exemplar Note IDs:** `[4337, 119, 3849]`
 - **POST-HOC Exemplar Specialties:** Urology, Emergency Room Reports, Consult - History and Phy.
 
 ### Pattern 10: bunion, neuropsychological, hallux, shoes
 - **Size (Train Notes):** 58 notes (4.3%)
 - **Key Terms:** bunion, neuropsychological, hallux, shoes, correction, desires
-- **Exemplar Note IDs:** `[2304, 1195, 1854]`
 - **POST-HOC Exemplar Specialties:** Surgery, Podiatry, Orthopedic

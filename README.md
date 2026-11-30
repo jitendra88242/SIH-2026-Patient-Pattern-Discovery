@@ -1,91 +1,203 @@
-# SIH 2026: Patient Presentation Pattern Discovery
+# SIH 2026 — Patient Presentation Pattern Discovery
 
-**Unsupervised Discovery of Recurring Presentation Patterns in Structured Patient Histories**  
-Assigned scope under **SIH26047** (Ministry of Ayush, portal title: *Patient Case-Taking Software*).
+**Problem ID:** SIH26047
+**Team:** G46
+**Ministry:** Ministry of AYUSH
 
-> **System Status: Full End-to-End System Delivered & Verified (Gates 0 through 10 PASSED).**  
-> *Non-Diagnostic Exploratory Research Prototype.* This tool groups patient presentation histories into geometric archetypes for case-taking decision support. It does not diagnose, triage, predict diseases, or prescribe treatments. Allopathic transcription corpus (MTSamples) with no AYUSH clinical fields; no AYUSH clinical claims are made.
+> **Project status:** Exploratory research prototype. Validation results and limitations are documented below.
 
----
+## 1. Overview
 
-## 1. Headline Benchmark Results (Artifact-Sourced)
+This project explores whether patterns can be identified in structured sections of medical transcription histories using text-processing and unsupervised machine-learning techniques.
 
-All metrics are extracted directly from generated artifacts (`reports/results/metrics.json` and `models/manifest.json`), evaluated on the representative held-out test split (n=112 specialty notes, n=33 mapped diagnosis notes):
+The prototype processes medical note text, generates numerical representations, groups similar presentations, and displays exploratory pattern visualizations.
 
-| Metric | Rule-Based CC Baseline (k=13) | CC-KMeans Ablation (k=13) | Winning Model (`tfidf_svd_30_kmeans_k_10`) | Relative Gain vs Baseline |
-|---|---|---|---|---|
-| **Specialty ARI** | `0.0797` | `0.0876` | **`0.1162`** | **+45.8%** |
-| **Specialty Purity** | `0.3571` | `0.3661` | **`0.4107`** | **+15.0%** (Floor: 0.1964) |
-| **Specialty NMI** | `0.2871` | `0.3000` | **`0.4215`** | **+46.8%** |
-| **Dx Group ARI** | `0.0333` | `0.0636` | **`0.0941`** | **+182.6%** |
-| **Dx Group Purity** | `0.4545` | `0.4242` | **`0.4848`** | **+6.7%** |
+**Important:** This is not a diagnostic, treatment, triage, or clinical decision-support system. Its output must not be used to make decisions about patient care.
 
-### Statistical Controls & Bounds
-- **Permutation Null (100 shuffles):** Specialty ARI 95th percentile null = `0.0240`. The observed ARI (`0.1162`) **strictly exceeds the 95th percentile null** ($p < 0.01$).
-- **Bootstrap 95% Confidence Intervals:** Specialty ARI: `[0.1142, 0.2351]`; Purity: `[0.3882, 0.5315]`.
-- **Template Confound Guard:** $ARI(\text{clusters}, \text{header\_signature}) = 0.0007 \ll 0.1162 \implies$ Format-driven flag is **`False`**. Clusters reflect presentation semantics, not documentation styles.
-- **Leakage Sensitivity:** Masking known diagnostic terms preserves ARI (`0.1092` vs `0.1162`).
+The dataset used is MTSamples, an English-language medical transcription corpus. It is not an AYUSH-specific dataset and does not provide verified longitudinal patient histories. No AYUSH clinical effectiveness claims are made.
 
----
+## 2. Objectives
 
-## 2. Key Architecture Components
+- Explore similarities between medical presentation histories.
+- Extract text-based representations from medical notes.
+- Discover exploratory clusters using unsupervised learning.
+- Visualize patterns and cluster relationships.
+- Compare clustering configurations using available evaluation metrics.
+- Present limitations and evaluation results transparently.
 
-1. **Unsupervised Pipeline (`src/`):**
-   - Section extraction with regex header normalization (`src/sections.py`).
-   - Group-aware disjoint 80/20 train/test split preventing near-duplicate leakage (`src/split.py`).
-   - TF-IDF + Truncated SVD (30 components) + L2 spherical normalization.
-   - 10 presentation archetypes discovered label-free using silhouette and stability criteria.
-2. **Out-of-Sample Pattern Matcher (`src/matcher.py`):**
-   - Projects new histories into 30-dim SVD space; computes cosine similarity to cluster centroids.
-   - Project Heuristic H6 calibration cutoff (`0.4333`) guards against forced low-confidence matches.
-   - Extracts matched presentation terms and corpus-frequent unentered terms to guide case-taking inquiry.
-   - **Zero user-entered text is logged or saved to disk.**
-3. **FastAPI REST Backend (`app/backend/`):**
-   - Endpoints: `/api/health`, `/api/overview`, `/api/patterns`, `/api/evaluation`, `/api/audit-summary`, `/api/match`.
-   - Complete input validation (422 on $< 3$ words or empty inputs; length clamped to 5000 chars).
-   - Degraded state handling: returns explicit 503 if models are unbuilt.
-4. **Next.js 14 Web Frontend (`app/frontend/`):**
-   - App Router, TypeScript, Tailwind CSS, Lucide icons.
-   - Interactive pages: Dashboard (`/`), Case Intake (`/new-case`), Match Results (`/results`), Discovered Patterns (`/patterns`), Scientific Benchmarks (`/evaluation`), and Dataset Audit (`/audit`).
-   - Persistent non-diagnostic disclaimer banner rendered across all views.
+## 3. Technology Stack
 
----
+### Frontend
+- Next.js 14
+- React
+- TypeScript
+- Tailwind CSS
 
-## 3. Quick Start
+### Backend and Machine Learning
+- Python
+- FastAPI
+- scikit-learn
+- NumPy
+- Pandas
+- Joblib
 
-### 3.1 Python Environment & Full Test Suite
+## 4. Methodology
+
+The current pattern-discovery pipeline uses:
+
+1. **Text representation:** TF-IDF with a maximum of 2,500 features and unigram/bigram terms.
+2. **Dimensionality reduction:** Truncated SVD to 30 dimensions.
+3. **Normalization:** L2 normalization of the reduced representations.
+4. **Clustering:** KMeans with 10 clusters.
+5. **Similarity:** Cosine similarity for comparing presentations with cluster representations.
+6. **Visualization:** PCA projection for three-dimensional exploratory visualization.
+
+The three-dimensional projection retains approximately 26.6% of the variance in the 30-dimensional representation. Therefore, the visualization should not be interpreted as a faithful representation of all high-dimensional distances.
+
+## 5. Evaluation Results
+
+The current recorded evaluation includes the following aggregate metrics:
+
+| Model / Baseline | k | Specialty ARI | Specialty Purity | Specialty NMI | DxGroup ARI | DxGroup Purity |
+|---|---:|---:|---:|---:|---:|---:|
+| Rule-Based CC Lexicon | 13 | 0.0797 | 0.3571 | 0.2871 | 0.0333 | 0.3030 |
+| CC-only TF-IDF + KMeans | 13 | 0.0876 | 0.3661 | 0.3000 | 0.0329 | 0.3333 |
+| Pattern Discovery | 10 | 0.1162 | 0.4107 | 0.4215 | 0.0941 | 0.4848 |
+
+These are exploratory evaluation results against available dataset labels. Specialty and diagnosis-group labels are proxy evaluation targets, not verified clinical ground truth.
+
+The results do not establish clinical validity, diagnostic accuracy, or patient outcome improvement.
+
+## 6. Experimental Findings and Limitations
+
+- The selected configuration achieved a Specialty ARI of 0.1162.
+- The recorded training stability was approximately 0.4182. This is below the 0.50 stability threshold used during model selection.
+- The observed silhouette score on the test evaluation was approximately 0.119, indicating weak cluster separation.
+- The combined CC + HPI + ROS configuration achieved a Specialty ARI of 0.1162, compared with 0.0973 for CC-only and 0.0954 for CC + HPI. This does not establish that HPI alone improves clustering.
+- Template and reporting-style effects may influence discovered clusters. The available header-signature ARI alone is insufficient to rule out template confounding.
+- The H6 similarity cutoff is a heuristic threshold, not a calibrated probability, confidence score, or measure of clinical certainty.
+- Similarity between two notes does not establish that they describe the same disease or clinical condition.
+- The dataset contains transcription samples, not verified unique patients or longitudinal patient records.
+
+## 7. Dataset and Data Handling
+
+The project uses the MTSamples medical transcription corpus, sourced through the Kaggle dataset `tboyle10/medicaltranscriptions`.
+
+The dataset contains English-language transcription samples. Rows represent transcribed notes and should not be interpreted as verified unique patients.
+
+The raw dataset is not included in this repository.
+
+Users should obtain the dataset from its original source and independently verify the applicable licence and redistribution terms before using or redistributing it.
+
+A small synthetic fixture is included for testing. Synthetic examples are not real patient records.
+
+## 8. Repository Structure
+
+```text
+SIH-2026-Patient-Pattern-Discovery/
+├── app/
+│   ├── backend/
+│   └── frontend/
+├── configs/
+├── docs/
+├── models/
+├── reports/
+│   ├── results/
+│   └── RESULTS.md
+├── src/
+├── tests/
+│   └── fixtures/
+├── DATASET_AUDIT.md
+├── README.md
+└── requirements.txt
+```
+
+## 9. Local Setup
+
+### Prerequisites
+
+- Python 3.11+
+- Node.js and npm
+
+### Backend
+
+From the repository root, create and activate a virtual environment if one does not already exist:
+
 ```powershell
-# Activate environment
+python -m venv .venv
 .\.venv\Scripts\Activate.ps1
-
-# Run the 40 automated verification tests
-python -m pytest tests -v
 ```
 
-### 3.2 Start FastAPI Backend
+Install Python dependencies:
+
 ```powershell
-uvicorn app.backend.main:app --port 8000
+pip install -r requirements.txt
 ```
-- API Docs: [http://localhost:8000/docs](http://localhost:8000/docs)
-- Health Status: [http://localhost:8000/api/health](http://localhost:8000/api/health)
 
-### 3.3 Start Next.js Frontend
+Start the backend:
+
+```powershell
+python -m uvicorn app.backend.main:app --reload --port 8000
+```
+
+If the project dependencies are already installed in `.venv`, you can also start it directly using:
+
+```powershell
+.\.venv\Scripts\python -m uvicorn app.backend.main:app --reload --port 8000
+```
+
+### Frontend
+
+Open another terminal:
+
 ```powershell
 cd app/frontend
+npm install
 npm run dev
 ```
-- Web Application: [http://localhost:3000](http://localhost:3000)
 
----
+Open the local development URL printed by Next.js in your terminal.
 
-## 4. Documentation Index
+## 10. Testing and Verification
 
-- [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md): System architecture diagram (Mermaid) and data flow specifications.
-- [docs/LIMITATIONS.md](docs/LIMITATIONS.md): Scope boundaries, MTSamples data limitations, and AYUSH boundary disclosures.
-- [docs/REPRODUCE.md](docs/REPRODUCE.md): Step-by-step reproduction guide from raw CSV to full web application.
-- [docs/DEMO.md](docs/DEMO.md): 5-minute hackathon judge walkthrough script.
-- [docs/STATE.md](docs/STATE.md): Current operational project state and gate statuses.
-- [docs/AGENT_LOG.md](docs/AGENT_LOG.md): Append-only chronological engineering audit log.
-- [docs/PREREGISTRATION.md](docs/PREREGISTRATION.md): Preregistered protocol frozen before clustering runs (SHA-256: `7edf83187bc...`).
-- [DATASET_AUDIT.md](DATASET_AUDIT.md): Exact 4,999 record reconciliation and data quality audit.
-- [reports/RESULTS.md](reports/RESULTS.md): Detailed scientific evaluation and benchmark results.
+Run the Python tests from the repository root:
+
+```powershell
+python -m pytest
+```
+
+Run frontend checks from `app/frontend`:
+
+```powershell
+npm run lint
+npm run build
+```
+
+Test counts and build results should be taken from the latest execution, not assumed from earlier runs.
+
+## 11. Responsible Use
+
+This project is an academic and exploratory machine-learning prototype.
+
+It must not be used for:
+
+- Diagnosing diseases.
+- Recommending treatments or medication.
+- Patient triage or emergency decisions.
+- Replacing qualified healthcare professionals.
+- Inferring clinical certainty from cluster membership or similarity scores.
+
+The dataset is not AYUSH-specific. The discovered clusters are computational groupings and have not been clinically validated.
+
+## 12. Future Work
+
+- Evaluate on appropriately licensed and representative datasets.
+- Improve validation of discovered patterns.
+- Investigate possible template and reporting-style confounding.
+- Evaluate robustness across different datasets and note formats.
+- Conduct expert review before considering any clinical research application.
+- Improve documentation, reproducibility, and test coverage.
+
+## 13. Disclaimer
+
+This software is provided for educational and research purposes only. It is an exploratory text-analysis prototype, not a medical device or clinically validated system. The developers make no claims regarding diagnostic accuracy, treatment effectiveness, or clinical suitability.

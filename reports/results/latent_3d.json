@@ -182,7 +182,6 @@
   ],
   "points": [
     {
-      "id": 15,
       "cluster_id": 6,
       "pattern_name": "Pattern 7: sugars, dietary, cholesterol, lot",
       "x": 0.0503,
@@ -193,7 +192,6 @@
       "margin": 0.0457
     },
     {
-      "id": 31,
       "cluster_id": 4,
       "pattern_name": "Pattern 5: congestive, ventricular, aortic, standpoint",
       "x": -0.0293,
@@ -204,7 +202,6 @@
       "margin": 0.0494
     },
     {
-      "id": 49,
       "cluster_id": 0,
       "pattern_name": "Pattern 1: circumcision, otitis, congestion, mom",
       "x": 0.0108,
@@ -215,7 +212,6 @@
       "margin": 0.2944
     },
     {
-      "id": 85,
       "cluster_id": 1,
       "pattern_name": "Pattern 2: respect, suicidal, epilepsy, paranoid",
       "x": -0.1307,
@@ -226,7 +222,6 @@
       "margin": 0.1316
     },
     {
-      "id": 129,
       "cluster_id": 1,
       "pattern_name": "Pattern 2: respect, suicidal, epilepsy, paranoid",
       "x": -0.1623,
@@ -237,7 +232,6 @@
       "margin": 0.1133
     },
     {
-      "id": 130,
       "cluster_id": 8,
       "pattern_name": "Pattern 9: ros, reporting, orthopnea, pancreatic",
       "x": -0.1905,
@@ -248,7 +242,6 @@
       "margin": 0.0011
     },
     {
-      "id": 132,
       "cluster_id": 1,
       "pattern_name": "Pattern 2: respect, suicidal, epilepsy, paranoid",
       "x": 0.0023,
@@ -259,7 +252,6 @@
       "margin": 0.0258
     },
     {
-      "id": 171,
       "cluster_id": 8,
       "pattern_name": "Pattern 9: ros, reporting, orthopnea, pancreatic",
       "x": -0.0467,
@@ -270,7 +262,6 @@
       "margin": 0.1986
     },
     {
-      "id": 269,
       "cluster_id": 1,
       "pattern_name": "Pattern 2: respect, suicidal, epilepsy, paranoid",
       "x": 0.204,
@@ -281,7 +272,6 @@
       "margin": 0.0168
     },
     {
-      "id": 326,
       "cluster_id": 7,
       "pattern_name": "Pattern 8: nodosum, uterus, carcinoma, cmv",
       "x": 0.1616,
@@ -292,7 +282,6 @@
       "margin": 0.0198
     },
     {
-      "id": 334,
       "cluster_id": 2,
       "pattern_name": "Pattern 3: aphasia, toilet, altered, staff",
       "x": 0.0904,
@@ -303,7 +292,6 @@
       "margin": 0.2168
     },
     {
-      "id": 385,
       "cluster_id": 5,
       "pattern_name": "Pattern 6: gravida, grafting, septal, para",
       "x": 0.3966,
@@ -314,7 +302,6 @@
       "margin": 0.0887
     },
     {
-      "id": 422,
       "cluster_id": 9,
       "pattern_name": "Pattern 10: bunion, neuropsychological, hallux, shoes",
       "x": 0.3928,
@@ -325,7 +312,6 @@
       "margin": 0.3325
     },
     {
-      "id": 461,
       "cluster_id": 2,
       "pattern_name": "Pattern 3: aphasia, toilet, altered, staff",
       "x": 0.4463,
@@ -336,7 +322,6 @@
       "margin": 0.1278
     },
     {
-      "id": 466,
       "cluster_id": 4,
       "pattern_name": "Pattern 5: congestive, ventricular, aortic, standpoint",
       "x": 0.3555,
@@ -347,7 +332,6 @@
       "margin": 0.2208
     },
     {
-      "id": 474,
       "cluster_id": 4,
       "pattern_name": "Pattern 5: congestive, ventricular, aortic, standpoint",
       "x": 0.4251,
@@ -358,7 +342,6 @@
       "margin": 0.0098
     },
     {
-      "id": 519,
       "cluster_id": 7,
       "pattern_name": "Pattern 8: nodosum, uterus, carcinoma, cmv",
       "x": 0.2624,
@@ -369,7 +352,6 @@
       "margin": 0.2921
     },
     {
-      "id": 570,
       "cluster_id": 7,
       "pattern_name": "Pattern 8: nodosum, uterus, carcinoma, cmv",
       "x": 0.1496,
@@ -380,7 +362,6 @@
       "margin": 0.3956
     },
     {
-      "id": 573,
       "cluster_id": 3,
       "pattern_name": "Pattern 4: l4, epidural, l3, nerve",
       "x": 0.4738,
@@ -391,7 +372,6 @@
       "margin": 0.0914
     },
     {
-      "id": 576,
       "cluster_id": 5,
       "pattern_name": "Pattern 6: gravida, grafting, septal, para",
       "x": 0.4651,
@@ -402,7 +382,6 @@
       "margin": 0.0367
     },
     {
-      "id": 584,
       "cluster_id": 5,
       "pattern_name": "Pattern 6: gravida, grafting, septal, para",
       "x": 0.4423,
@@ -413,7 +392,6 @@
       "margin": 0.1681
     },
     {
-      "id": 597,
       "cluster_id": 3,
       "pattern_name": "Pattern 4: l4, epidural, l3, nerve",
       "x": 0.1193,
@@ -424,7 +402,6 @@
       "margin": 0.0471
     },
     {
-      "id": 660,
       "cluster_id": 7,
       "pattern_name": "Pattern 8: nodosum, uterus, carcinoma, cmv",
       "x": 0.2329,
@@ -435,7 +412,6 @@
       "margin": 0.2869
     },
     {
-      "id": 682,
       "cluster_id": 2,
       "pattern_name": "Pattern 3: aphasia, toilet, altered, staff",
       "x": 0.1182,
@@ -446,7 +422,6 @@
       "margin": 0.0136
     },
     {
-      "id": 813,
       "cluster_id": 5,
       "pattern_name": "Pattern 6: gravida, grafting, septal, para",
       "x": 0.4248,
@@ -457,7 +432,6 @@
       "margin": 0.1653
     },
     {
-      "id": 865,
       "cluster_id": 5,
       "pattern_name": "Pattern 6: gravida, grafting, septal, para",
       "x": 0.2483,
@@ -468,7 +442,6 @@
       "margin": 0.2757
     },
     {
-      "id": 976,
       "cluster_id": 2,
       "pattern_name": "Pattern 3: aphasia, toilet, altered, staff",
       "x": 0.3171,
@@ -479,7 +452,6 @@
       "margin": 0.0291
     },
     {
-      "id": 1118,
       "cluster_id": 9,
       "pattern_name": "Pattern 10: bunion, neuropsychological, hallux, shoes",
       "x": 0.3037,
@@ -490,7 +462,6 @@
       "margin": 0.5352
     },
     {
-      "id": 1120,
       "cluster_id": 9,
       "pattern_name": "Pattern 10: bunion, neuropsychological, hallux, shoes",
       "x": 0.2562,
@@ -501,7 +472,6 @@
       "margin": 0.4067
     },
     {
-      "id": 1275,
       "cluster_id": 3,
       "pattern_name": "Pattern 4: l4, epidural, l3, nerve",
       "x": 0.2816,
@@ -512,7 +482,6 @@
       "margin": 0.0805
     },
     {
-      "id": 1287,
       "cluster_id": 8,
       "pattern_name": "Pattern 9: ros, reporting, orthopnea, pancreatic",
       "x": -0.2538,
@@ -523,7 +492,6 @@
       "margin": 0.3089
     },
     {
-      "id": 1299,
       "cluster_id": 1,
       "pattern_name": "Pattern 2: respect, suicidal, epilepsy, paranoid",
       "x": -0.0778,
@@ -534,7 +502,6 @@
       "margin": 0.1178
     },
     {
-      "id": 1308,
       "cluster_id": 1,
       "pattern_name": "Pattern 2: respect, suicidal, epilepsy, paranoid",
       "x": -0.1825,
@@ -545,7 +512,6 @@
       "margin": 0.1632
     },
     {
-      "id": 1328,
       "cluster_id": 6,
       "pattern_name": "Pattern 7: sugars, dietary, cholesterol, lot",
       "x": -0.2926,
@@ -556,7 +522,6 @@
       "margin": 0.0713
     },
     {
-      "id": 1340,
       "cluster_id": 6,
       "pattern_name": "Pattern 7: sugars, dietary, cholesterol, lot",
       "x": -0.2656,
@@ -567,7 +532,6 @@
       "margin": 0.2499
     },
     {
-      "id": 1352,
       "cluster_id": 8,
       "pattern_name": "Pattern 9: ros, reporting, orthopnea, pancreatic",
       "x": -0.127,
@@ -578,7 +542,6 @@
       "margin": 0.023
     },
     {
-      "id": 1367,
       "cluster_id": 8,
       "pattern_name": "Pattern 9: ros, reporting, orthopnea, pancreatic",
       "x": -0.3982,
@@ -589,7 +552,6 @@
       "margin": 0.0319
     },
     {
-      "id": 1368,
       "cluster_id": 4,
       "pattern_name": "Pattern 5: congestive, ventricular, aortic, standpoint",
       "x": 0.0032,
@@ -600,7 +562,6 @@
       "margin": 0.1833
     },
     {
-      "id": 1371,
       "cluster_id": 8,
       "pattern_name": "Pattern 9: ros, reporting, orthopnea, pancreatic",
       "x": -0.266,
@@ -611,7 +572,6 @@
       "margin": 0.0563
     },
     {
-      "id": 1374,
       "cluster_id": 6,
       "pattern_name": "Pattern 7: sugars, dietary, cholesterol, lot",
       "x": -0.3033,
@@ -622,7 +582,6 @@
       "margin": 0.2475
     },
     {
-      "id": 1383,
       "cluster_id": 6,
       "pattern_name": "Pattern 7: sugars, dietary, cholesterol, lot",
       "x": -0.3045,
@@ -633,7 +592,6 @@
       "margin": 0.0281
     },
     {
-      "id": 1388,
       "cluster_id": 3,
       "pattern_name": "Pattern 4: l4, epidural, l3, nerve",
       "x": -0.1963,
@@ -644,7 +602,6 @@
       "margin": 0.0814
     },
     {
-      "id": 1389,
       "cluster_id": 8,
       "pattern_name": "Pattern 9: ros, reporting, orthopnea, pancreatic",
       "x": -0.3577,
@@ -655,7 +612,6 @@
       "margin": 0.2045
     },
     {
-      "id": 1390,
       "cluster_id": 4,
       "pattern_name": "Pattern 5: congestive, ventricular, aortic, standpoint",
       "x": 0.0142,
@@ -666,7 +622,6 @@
       "margin": 0.0485
     },
     {
-      "id": 1391,
       "cluster_id": 6,
       "pattern_name": "Pattern 7: sugars, dietary, cholesterol, lot",
       "x": -0.1391,
@@ -677,7 +632,6 @@
       "margin": 0.1009
     },
     {
-      "id": 1394,
       "cluster_id": 0,
       "pattern_name": "Pattern 1: circumcision, otitis, congestion, mom",
       "x": -0.1146,
@@ -688,7 +642,6 @@
       "margin": 0.0209
     },
     {
-      "id": 1397,
       "cluster_id": 5,
       "pattern_name": "Pattern 6: gravida, grafting, septal, para",
       "x": 0.1493,
@@ -699,7 +652,6 @@
       "margin": 0.127
     },
     {
-      "id": 1401,
       "cluster_id": 5,
       "pattern_name": "Pattern 6: gravida, grafting, septal, para",
       "x": 0.2617,
@@ -710,7 +662,6 @@
       "margin": 0.1826
     },
     {
-      "id": 1404,
       "cluster_id": 1,
       "pattern_name": "Pattern 2: respect, suicidal, epilepsy, paranoid",
       "x": -0.1623,
@@ -721,7 +672,6 @@
       "margin": 0.1133
     },
     {
-      "id": 1412,
       "cluster_id": 6,
       "pattern_name": "Pattern 7: sugars, dietary, cholesterol, lot",
       "x": -0.157,
@@ -732,7 +682,6 @@
       "margin": 0.1283
     },
     {
-      "id": 1417,
       "cluster_id": 2,
       "pattern_name": "Pattern 3: aphasia, toilet, altered, staff",
       "x": -0.1376,
@@ -743,7 +692,6 @@
       "margin": 0.0059
     },
     {
-      "id": 1421,
       "cluster_id": 6,
       "pattern_name": "Pattern 7: sugars, dietary, cholesterol, lot",
       "x": -0.2933,
@@ -754,7 +702,6 @@
       "margin": 0.16
     },
     {
-      "id": 1422,
       "cluster_id": 8,
       "pattern_name": "Pattern 9: ros, reporting, orthopnea, pancreatic",
       "x": -0.4415,
@@ -765,7 +712,6 @@
       "margin": 0.2233
     },
     {
-      "id": 1437,
       "cluster_id": 2,
       "pattern_name": "Pattern 3: aphasia, toilet, altered, staff",
       "x": 0.2095,
@@ -776,7 +722,6 @@
       "margin": 0.0125
     },
     {
-      "id": 1442,
       "cluster_id": 6,
       "pattern_name": "Pattern 7: sugars, dietary, cholesterol, lot",
       "x": -0.0835,
@@ -787,7 +732,6 @@
       "margin": 0.2815
     },
     {
-      "id": 1446,
       "cluster_id": 7,
       "pattern_name": "Pattern 8: nodosum, uterus, carcinoma, cmv",
       "x": -0.0666,
@@ -798,7 +742,6 @@
       "margin": 0.3345
     },
     {
-      "id": 1450,
       "cluster_id": 4,
       "pattern_name": "Pattern 5: congestive, ventricular, aortic, standpoint",
       "x": 0.1699,
@@ -809,7 +752,6 @@
       "margin": 0.1741
     },
     {
-      "id": 1461,
       "cluster_id": 1,
       "pattern_name": "Pattern 2: respect, suicidal, epilepsy, paranoid",
       "x": -0.1825,
@@ -820,7 +762,6 @@
       "margin": 0.1632
     },
     {
-      "id": 1463,
       "cluster_id": 4,
       "pattern_name": "Pattern 5: congestive, ventricular, aortic, standpoint",
       "x": -0.0994,
@@ -831,7 +772,6 @@
       "margin": 0.0095
     },
     {
-      "id": 1478,
       "cluster_id": 5,
       "pattern_name": "Pattern 6: gravida, grafting, septal, para",
       "x": -0.1104,
@@ -842,7 +782,6 @@
       "margin": 0.1475
     },
     {
-      "id": 1481,
       "cluster_id": 8,
       "pattern_name": "Pattern 9: ros, reporting, orthopnea, pancreatic",
       "x": -0.266,
@@ -853,7 +792,6 @@
       "margin": 0.0563
     },
     {
-      "id": 1483,
       "cluster_id": 8,
       "pattern_name": "Pattern 9: ros, reporting, orthopnea, pancreatic",
       "x": -0.1149,
@@ -864,7 +802,6 @@
       "margin": 0.057
     },
     {
-      "id": 1487,
       "cluster_id": 5,
       "pattern_name": "Pattern 6: gravida, grafting, septal, para",
       "x": -0.2045,
@@ -875,7 +812,6 @@
       "margin": 0.0228
     },
     {
-      "id": 1643,
       "cluster_id": 3,
       "pattern_name": "Pattern 4: l4, epidural, l3, nerve",
       "x": -0.0337,
@@ -886,7 +822,6 @@
       "margin": 0.3304
     },
     {
-      "id": 1721,
       "cluster_id": 4,
       "pattern_name": "Pattern 5: congestive, ventricular, aortic, standpoint",
       "x": 0.2191,
@@ -897,7 +832,6 @@
       "margin": 0.2181
     },
     {
-      "id": 1765,
       "cluster_id": 1,
       "pattern_name": "Pattern 2: respect, suicidal, epilepsy, paranoid",
       "x": -0.1749,
@@ -908,7 +842,6 @@
       "margin": 0.1177
     },
     {
-      "id": 1771,
       "cluster_id": 1,
       "pattern_name": "Pattern 2: respect, suicidal, epilepsy, paranoid",
       "x": -0.315,
@@ -919,7 +852,6 @@
       "margin": 0.131
     },
     {
-      "id": 1774,
       "cluster_id": 1,
       "pattern_name": "Pattern 2: respect, suicidal, epilepsy, paranoid",
       "x": -0.3639,
@@ -930,7 +862,6 @@
       "margin": 0.1867
     },
     {
-      "id": 1781,
       "cluster_id": 2,
       "pattern_name": "Pattern 3: aphasia, toilet, altered, staff",
       "x": 0.2683,
@@ -941,7 +872,6 @@
       "margin": 0.1239
     },
     {
-      "id": 1782,
       "cluster_id": 2,
       "pattern_name": "Pattern 3: aphasia, toilet, altered, staff",
       "x": 0.3249,
@@ -952,7 +882,6 @@
       "margin": 0.0802
     },
     {
-      "id": 1784,
       "cluster_id": 1,
       "pattern_name": "Pattern 2: respect, suicidal, epilepsy, paranoid",
       "x": 0.0289,
@@ -963,7 +892,6 @@
       "margin": 0.1569
     },
     {
-      "id": 1793,
       "cluster_id": 1,
       "pattern_name": "Pattern 2: respect, suicidal, epilepsy, paranoid",
       "x": 0.1522,
@@ -974,7 +902,6 @@
       "margin": 0.0647
     },
     {
-      "id": 1796,
       "cluster_id": 9,
       "pattern_name": "Pattern 10: bunion, neuropsychological, hallux, shoes",
       "x": 0.311,
@@ -985,7 +912,6 @@
       "margin": 0.1518
     },
     {
-      "id": 1801,
       "cluster_id": 1,
       "pattern_name": "Pattern 2: respect, suicidal, epilepsy, paranoid",
       "x": -0.1807,
@@ -996,7 +922,6 @@
       "margin": 0.3047
     },
     {
-      "id": 1806,
       "cluster_id": 2,
       "pattern_name": "Pattern 3: aphasia, toilet, altered, staff",
       "x": 0.3926,
@@ -1007,7 +932,6 @@
       "margin": 0.0992
     },
     {
-      "id": 1814,
       "cluster_id": 1,
       "pattern_name": "Pattern 2: respect, suicidal, epilepsy, paranoid",
       "x": 0.1411,
@@ -1018,7 +942,6 @@
       "margin": 0.173
     },
     {
-      "id": 1820,
       "cluster_id": 9,
       "pattern_name": "Pattern 10: bunion, neuropsychological, hallux, shoes",
       "x": 0.3928,
@@ -1029,7 +952,6 @@
       "margin": 0.3325
     },
     {
-      "id": 1848,
       "cluster_id": 9,
       "pattern_name": "Pattern 10: bunion, neuropsychological, hallux, shoes",
       "x": 0.2562,
@@ -1040,7 +962,6 @@
       "margin": 0.4067
     },
     {
-      "id": 1865,
       "cluster_id": 3,
       "pattern_name": "Pattern 4: l4, epidural, l3, nerve",
       "x": 0.2597,
@@ -1051,7 +972,6 @@
       "margin": 0.1125
     },
     {
-      "id": 1878,
       "cluster_id": 3,
       "pattern_name": "Pattern 4: l4, epidural, l3, nerve",
       "x": -0.0337,
@@ -1062,7 +982,6 @@
       "margin": 0.3304
     },
     {
-      "id": 1883,
       "cluster_id": 0,
       "pattern_name": "Pattern 1: circumcision, otitis, congestion, mom",
       "x": -0.2464,
@@ -1073,7 +992,6 @@
       "margin": 0.078
     },
     {
-      "id": 1888,
       "cluster_id": 0,
       "pattern_name": "Pattern 1: circumcision, otitis, congestion, mom",
       "x": -0.2068,
@@ -1084,7 +1002,6 @@
       "margin": 0.0204
     },
     {
-      "id": 1889,
       "cluster_id": 0,
       "pattern_name": "Pattern 1: circumcision, otitis, congestion, mom",
       "x": -0.4205,
@@ -1095,7 +1012,6 @@
       "margin": 0.2238
     },
     {
-      "id": 1894,
       "cluster_id": 2,
       "pattern_name": "Pattern 3: aphasia, toilet, altered, staff",
       "x": 0.0904,
@@ -1106,7 +1022,6 @@
       "margin": 0.2168
     },
     {
-      "id": 1900,
       "cluster_id": 0,
       "pattern_name": "Pattern 1: circumcision, otitis, congestion, mom",
       "x": -0.4036,
@@ -1117,7 +1032,6 @@
       "margin": 0.0502
     },
     {
-      "id": 1907,
       "cluster_id": 1,
       "pattern_name": "Pattern 2: respect, suicidal, epilepsy, paranoid",
       "x": 0.0491,
@@ -1128,7 +1042,6 @@
       "margin": 0.0382
     },
     {
-      "id": 1912,
       "cluster_id": 1,
       "pattern_name": "Pattern 2: respect, suicidal, epilepsy, paranoid",
       "x": -0.1943,
@@ -1139,7 +1052,6 @@
       "margin": 0.117
     },
     {
-      "id": 1920,
       "cluster_id": 0,
       "pattern_name": "Pattern 1: circumcision, otitis, congestion, mom",
       "x": -0.2675,
@@ -1150,7 +1062,6 @@
       "margin": 0.1297
     },
     {
-      "id": 1925,
       "cluster_id": 0,
       "pattern_name": "Pattern 1: circumcision, otitis, congestion, mom",
       "x": -0.1596,
@@ -1161,7 +1072,6 @@
       "margin": 0.1344
     },
     {
-      "id": 1927,
       "cluster_id": 0,
       "pattern_name": "Pattern 1: circumcision, otitis, congestion, mom",
       "x": -0.1146,
@@ -1172,7 +1082,6 @@
       "margin": 0.0209
     },
     {
-      "id": 1936,
       "cluster_id": 2,
       "pattern_name": "Pattern 3: aphasia, toilet, altered, staff",
       "x": 0.1072,
@@ -1183,7 +1092,6 @@
       "margin": 0.0704
     },
     {
-      "id": 1941,
       "cluster_id": 0,
       "pattern_name": "Pattern 1: circumcision, otitis, congestion, mom",
       "x": -0.4508,
@@ -1194,7 +1102,6 @@
       "margin": 0.4309
     },
     {
-      "id": 2060,
       "cluster_id": 5,
       "pattern_name": "Pattern 6: gravida, grafting, septal, para",
       "x": 0.3966,
@@ -1205,7 +1112,6 @@
       "margin": 0.0887
     },
     {
-      "id": 2075,
       "cluster_id": 3,
       "pattern_name": "Pattern 4: l4, epidural, l3, nerve",
       "x": 0.2597,
@@ -1216,7 +1122,6 @@
       "margin": 0.1125
     },
     {
-      "id": 2119,
       "cluster_id": 3,
       "pattern_name": "Pattern 4: l4, epidural, l3, nerve",
       "x": -0.0762,
@@ -1227,7 +1132,6 @@
       "margin": 0.2274
     },
     {
-      "id": 2162,
       "cluster_id": 3,
       "pattern_name": "Pattern 4: l4, epidural, l3, nerve",
       "x": 0.4738,
@@ -1238,7 +1142,6 @@
       "margin": 0.0914
     },
     {
-      "id": 2163,
       "cluster_id": 3,
       "pattern_name": "Pattern 4: l4, epidural, l3, nerve",
       "x": 0.1739,
@@ -1249,7 +1152,6 @@
       "margin": 0.4543
     },
     {
-      "id": 2168,
       "cluster_id": 5,
       "pattern_name": "Pattern 6: gravida, grafting, septal, para",
       "x": 0.4651,
@@ -1260,7 +1162,6 @@
       "margin": 0.0367
     },
     {
-      "id": 2180,
       "cluster_id": 1,
       "pattern_name": "Pattern 2: respect, suicidal, epilepsy, paranoid",
       "x": 0.0277,
@@ -1271,7 +1172,6 @@
       "margin": 0.0394
     },
     {
-      "id": 2187,
       "cluster_id": 5,
       "pattern_name": "Pattern 6: gravida, grafting, septal, para",
       "x": 0.2332,
@@ -1282,7 +1182,6 @@
       "margin": 0.0299
     },
     {
-      "id": 2243,
       "cluster_id": 2,
       "pattern_name": "Pattern 3: aphasia, toilet, altered, staff",
       "x": 0.4167,
@@ -1293,7 +1192,6 @@
       "margin": 0.3303
     },
     {
-      "id": 2297,
       "cluster_id": 9,
       "pattern_name": "Pattern 10: bunion, neuropsychological, hallux, shoes",
       "x": 0.2562,
@@ -1304,7 +1202,6 @@
       "margin": 0.4067
     },
     {
-      "id": 2298,
       "cluster_id": 9,
       "pattern_name": "Pattern 10: bunion, neuropsychological, hallux, shoes",
       "x": 0.3037,
@@ -1315,7 +1212,6 @@
       "margin": 0.5352
     },
     {
-      "id": 2300,
       "cluster_id": 3,
       "pattern_name": "Pattern 4: l4, epidural, l3, nerve",
       "x": 0.1885,
@@ -1326,7 +1222,6 @@
       "margin": 0.0186
     },
     {
-      "id": 2360,
       "cluster_id": 3,
       "pattern_name": "Pattern 4: l4, epidural, l3, nerve",
       "x": 0.2816,
@@ -1337,7 +1232,6 @@
       "margin": 0.0805
     },
     {
-      "id": 2453,
       "cluster_id": 0,
       "pattern_name": "Pattern 1: circumcision, otitis, congestion, mom",
       "x": -0.4291,
@@ -1348,7 +1242,6 @@
       "margin": 0.2495
     },
     {
-      "id": 2501,
       "cluster_id": 8,
       "pattern_name": "Pattern 9: ros, reporting, orthopnea, pancreatic",
       "x": -0.5633,
@@ -1359,7 +1252,6 @@
       "margin": 0.1162
     },
     {
-      "id": 2506,
       "cluster_id": 8,
       "pattern_name": "Pattern 9: ros, reporting, orthopnea, pancreatic",
       "x": -0.2538,
@@ -1370,7 +1262,6 @@
       "margin": 0.3089
     },
     {
-      "id": 2509,
       "cluster_id": 4,
       "pattern_name": "Pattern 5: congestive, ventricular, aortic, standpoint",
       "x": 0.0443,
@@ -1381,7 +1272,6 @@
       "margin": 0.3431
     },
     {
-      "id": 2543,
       "cluster_id": 7,
       "pattern_name": "Pattern 8: nodosum, uterus, carcinoma, cmv",
       "x": 0.1616,
@@ -1392,7 +1282,6 @@
       "margin": 0.0198
     },
     {
-      "id": 2547,
       "cluster_id": 8,
       "pattern_name": "Pattern 9: ros, reporting, orthopnea, pancreatic",
       "x": -0.1636,
@@ -1403,7 +1292,6 @@
       "margin": 0.0783
     },
     {
-      "id": 2554,
       "cluster_id": 8,
       "pattern_name": "Pattern 9: ros, reporting, orthopnea, pancreatic",
       "x": -0.2065,
@@ -1414,7 +1302,6 @@
       "margin": 0.2064
     },
     {
-      "id": 2564,
       "cluster_id": 5,
       "pattern_name": "Pattern 6: gravida, grafting, septal, para",
       "x": 0.4423,
@@ -1425,7 +1312,6 @@
       "margin": 0.1681
     },
     {
-      "id": 2651,
       "cluster_id": 7,
       "pattern_name": "Pattern 8: nodosum, uterus, carcinoma, cmv",
       "x": 0.3518,
@@ -1436,7 +1322,6 @@
       "margin": 0.3101
     },
     {
-      "id": 2690,
       "cluster_id": 7,
       "pattern_name": "Pattern 8: nodosum, uterus, carcinoma, cmv",
       "x": 0.1496,
@@ -1447,7 +1332,6 @@
       "margin": 0.3956
     },
     {
-      "id": 2693,
       "cluster_id": 7,
       "pattern_name": "Pattern 8: nodosum, uterus, carcinoma, cmv",
       "x": 0.2329,
@@ -1458,7 +1342,6 @@
       "margin": 0.2869
     },
     {
-      "id": 2697,
       "cluster_id": 3,
       "pattern_name": "Pattern 4: l4, epidural, l3, nerve",
       "x": 0.4738,
@@ -1469,7 +1352,6 @@
       "margin": 0.0914
     },
     {
-      "id": 2769,
       "cluster_id": 2,
       "pattern_name": "Pattern 3: aphasia, toilet, altered, staff",
       "x": 0.1116,
@@ -1480,7 +1362,6 @@
       "margin": 0.1837
     },
     {
-      "id": 2774,
       "cluster_id": 1,
       "pattern_name": "Pattern 2: respect, suicidal, epilepsy, paranoid",
       "x": -0.0803,
@@ -1491,7 +1372,6 @@
       "margin": 0.1816
     },
     {
-      "id": 2789,
       "cluster_id": 9,
       "pattern_name": "Pattern 10: bunion, neuropsychological, hallux, shoes",
       "x": 0.311,
@@ -1502,7 +1382,6 @@
       "margin": 0.1518
     },
     {
-      "id": 2790,
       "cluster_id": 1,
       "pattern_name": "Pattern 2: respect, suicidal, epilepsy, paranoid",
       "x": -0.1943,
@@ -1513,7 +1392,6 @@
       "margin": 0.117
     },
     {
-      "id": 2796,
       "cluster_id": 1,
       "pattern_name": "Pattern 2: respect, suicidal, epilepsy, paranoid",
       "x": -0.1563,
@@ -1524,7 +1402,6 @@
       "margin": 0.1692
     },
     {
-      "id": 2801,
       "cluster_id": 0,
       "pattern_name": "Pattern 1: circumcision, otitis, congestion, mom",
       "x": -0.2675,
@@ -1535,7 +1412,6 @@
       "margin": 0.1297
     },
     {
-      "id": 2803,
       "cluster_id": 3,
       "pattern_name": "Pattern 4: l4, epidural, l3, nerve",
       "x": -0.1579,
@@ -1546,7 +1422,6 @@
       "margin": 0.0523
     },
     {
-      "id": 2856,
       "cluster_id": 7,
       "pattern_name": "Pattern 8: nodosum, uterus, carcinoma, cmv",
       "x": 0.1496,
@@ -1557,7 +1432,6 @@
       "margin": 0.3956
     },
     {
-      "id": 2867,
       "cluster_id": 1,
       "pattern_name": "Pattern 2: respect, suicidal, epilepsy, paranoid",
       "x": -0.1807,
@@ -1568,7 +1442,6 @@
       "margin": 0.3047
     },
     {
-      "id": 2878,
       "cluster_id": 1,
       "pattern_name": "Pattern 2: respect, suicidal, epilepsy, paranoid",
       "x": -0.1666,
@@ -1579,7 +1452,6 @@
       "margin": 0.1194
     },
     {
-      "id": 2890,
       "cluster_id": 3,
       "pattern_name": "Pattern 4: l4, epidural, l3, nerve",
       "x": -0.0337,
@@ -1590,7 +1462,6 @@
       "margin": 0.3304
     },
     {
-      "id": 2946,
       "cluster_id": 1,
       "pattern_name": "Pattern 2: respect, suicidal, epilepsy, paranoid",
       "x": 0.1253,
@@ -1601,7 +1472,6 @@
       "margin": 0.0829
     },
     {
-      "id": 3009,
       "cluster_id": 2,
       "pattern_name": "Pattern 3: aphasia, toilet, altered, staff",
       "x": 0.1182,
@@ -1612,7 +1482,6 @@
       "margin": 0.0136
     },
     {
-      "id": 3012,
       "cluster_id": 8,
       "pattern_name": "Pattern 9: ros, reporting, orthopnea, pancreatic",
       "x": -0.2526,
@@ -1623,7 +1492,6 @@
       "margin": 0.2063
     },
     {
-      "id": 3018,
       "cluster_id": 1,
       "pattern_name": "Pattern 2: respect, suicidal, epilepsy, paranoid",
       "x": 0.0023,
@@ -1634,7 +1502,6 @@
       "margin": 0.0258
     },
     {
-      "id": 3047,
       "cluster_id": 2,
       "pattern_name": "Pattern 3: aphasia, toilet, altered, staff",
       "x": 0.1541,
@@ -1645,7 +1512,6 @@
       "margin": 0.0454
     },
     {
-      "id": 3087,
       "cluster_id": 6,
       "pattern_name": "Pattern 7: sugars, dietary, cholesterol, lot",
       "x": -0.2092,
@@ -1656,7 +1522,6 @@
       "margin": 0.1179
     },
     {
-      "id": 3111,
       "cluster_id": 2,
       "pattern_name": "Pattern 3: aphasia, toilet, altered, staff",
       "x": 0.2095,
@@ -1667,7 +1532,6 @@
       "margin": 0.0125
     },
     {
-      "id": 3114,
       "cluster_id": 1,
       "pattern_name": "Pattern 2: respect, suicidal, epilepsy, paranoid",
       "x": -0.0778,
@@ -1678,7 +1542,6 @@
       "margin": 0.1178
     },
     {
-      "id": 3117,
       "cluster_id": 8,
       "pattern_name": "Pattern 9: ros, reporting, orthopnea, pancreatic",
       "x": -0.2538,
@@ -1689,7 +1552,6 @@
       "margin": 0.3089
     },
     {
-      "id": 3129,
       "cluster_id": 6,
       "pattern_name": "Pattern 7: sugars, dietary, cholesterol, lot",
       "x": -0.2926,
@@ -1700,7 +1562,6 @@
       "margin": 0.0713
     },
     {
-      "id": 3131,
       "cluster_id": 0,
       "pattern_name": "Pattern 1: circumcision, otitis, congestion, mom",
       "x": -0.2675,
@@ -1711,7 +1572,6 @@
       "margin": 0.1297
     },
     {
-      "id": 3142,
       "cluster_id": 7,
       "pattern_name": "Pattern 8: nodosum, uterus, carcinoma, cmv",
       "x": 0.0151,
@@ -1722,7 +1582,6 @@
       "margin": 0.2874
     },
     {
-      "id": 3145,
       "cluster_id": 7,
       "pattern_name": "Pattern 8: nodosum, uterus, carcinoma, cmv",
       "x": 0.1705,
@@ -1733,7 +1592,6 @@
       "margin": 0.1173
     },
     {
-      "id": 3151,
       "cluster_id": 2,
       "pattern_name": "Pattern 3: aphasia, toilet, altered, staff",
       "x": -0.0654,
@@ -1744,7 +1602,6 @@
       "margin": 0.0142
     },
     {
-      "id": 3158,
       "cluster_id": 7,
       "pattern_name": "Pattern 8: nodosum, uterus, carcinoma, cmv",
       "x": -0.027,
@@ -1755,7 +1612,6 @@
       "margin": 0.2432
     },
     {
-      "id": 3183,
       "cluster_id": 7,
       "pattern_name": "Pattern 8: nodosum, uterus, carcinoma, cmv",
       "x": 0.0428,
@@ -1766,7 +1622,6 @@
       "margin": 0.286
     },
     {
-      "id": 3185,
       "cluster_id": 7,
       "pattern_name": "Pattern 8: nodosum, uterus, carcinoma, cmv",
       "x": -0.0666,
@@ -1777,7 +1632,6 @@
       "margin": 0.3345
     },
     {
-      "id": 3200,
       "cluster_id": 8,
       "pattern_name": "Pattern 9: ros, reporting, orthopnea, pancreatic",
       "x": -0.2657,
@@ -1788,7 +1642,6 @@
       "margin": 0.0564
     },
     {
-      "id": 3203,
       "cluster_id": 8,
       "pattern_name": "Pattern 9: ros, reporting, orthopnea, pancreatic",
       "x": -0.097,
@@ -1799,7 +1652,6 @@
       "margin": 0.0715
     },
     {
-      "id": 3208,
       "cluster_id": 1,
       "pattern_name": "Pattern 2: respect, suicidal, epilepsy, paranoid",
       "x": -0.0778,
@@ -1810,7 +1662,6 @@
       "margin": 0.1178
     },
     {
-      "id": 3209,
       "cluster_id": 2,
       "pattern_name": "Pattern 3: aphasia, toilet, altered, staff",
       "x": 0.1116,
@@ -1821,7 +1672,6 @@
       "margin": 0.1837
     },
     {
-      "id": 3217,
       "cluster_id": 1,
       "pattern_name": "Pattern 2: respect, suicidal, epilepsy, paranoid",
       "x": -0.1825,
@@ -1832,7 +1682,6 @@
       "margin": 0.1632
     },
     {
-      "id": 3269,
       "cluster_id": 8,
       "pattern_name": "Pattern 9: ros, reporting, orthopnea, pancreatic",
       "x": -0.127,
@@ -1843,7 +1692,6 @@
       "margin": 0.023
     },
     {
-      "id": 3275,
       "cluster_id": 7,
       "pattern_name": "Pattern 8: nodosum, uterus, carcinoma, cmv",
       "x": 0.1705,
@@ -1854,7 +1702,6 @@
       "margin": 0.1173
     },
     {
-      "id": 3294,
       "cluster_id": 8,
       "pattern_name": "Pattern 9: ros, reporting, orthopnea, pancreatic",
       "x": -0.3982,
@@ -1865,7 +1712,6 @@
       "margin": 0.0319
     },
     {
-      "id": 3296,
       "cluster_id": 4,
       "pattern_name": "Pattern 5: congestive, ventricular, aortic, standpoint",
       "x": 0.0032,
@@ -1876,7 +1722,6 @@
       "margin": 0.1833
     },
     {
-      "id": 3301,
       "cluster_id": 6,
       "pattern_name": "Pattern 7: sugars, dietary, cholesterol, lot",
       "x": -0.3033,
@@ -1887,7 +1732,6 @@
       "margin": 0.2475
     },
     {
-      "id": 3309,
       "cluster_id": 6,
       "pattern_name": "Pattern 7: sugars, dietary, cholesterol, lot",
       "x": -0.3045,
@@ -1898,7 +1742,6 @@
       "margin": 0.0281
     },
     {
-      "id": 3311,
       "cluster_id": 4,
       "pattern_name": "Pattern 5: congestive, ventricular, aortic, standpoint",
       "x": 0.0142,
@@ -1909,7 +1752,6 @@
       "margin": 0.0485
     },
     {
-      "id": 3312,
       "cluster_id": 3,
       "pattern_name": "Pattern 4: l4, epidural, l3, nerve",
       "x": -0.1963,
@@ -1920,7 +1762,6 @@
       "margin": 0.0814
     },
     {
-      "id": 3317,
       "cluster_id": 6,
       "pattern_name": "Pattern 7: sugars, dietary, cholesterol, lot",
       "x": -0.1391,
@@ -1931,7 +1772,6 @@
       "margin": 0.1009
     },
     {
-      "id": 3318,
       "cluster_id": 8,
       "pattern_name": "Pattern 9: ros, reporting, orthopnea, pancreatic",
       "x": -0.3577,
@@ -1942,7 +1782,6 @@
       "margin": 0.2045
     },
     {
-      "id": 3324,
       "cluster_id": 3,
       "pattern_name": "Pattern 4: l4, epidural, l3, nerve",
       "x": 0.0153,
@@ -1953,7 +1792,6 @@
       "margin": 0.1798
     },
     {
-      "id": 3329,
       "cluster_id": 8,
       "pattern_name": "Pattern 9: ros, reporting, orthopnea, pancreatic",
       "x": -0.0683,
@@ -1964,7 +1802,6 @@
       "margin": 0.0247
     },
     {
-      "id": 3330,
       "cluster_id": 3,
       "pattern_name": "Pattern 4: l4, epidural, l3, nerve",
       "x": 0.0867,
@@ -1975,7 +1812,6 @@
       "margin": 0.0307
     },
     {
-      "id": 3336,
       "cluster_id": 8,
       "pattern_name": "Pattern 9: ros, reporting, orthopnea, pancreatic",
       "x": 0.0101,
@@ -1986,7 +1822,6 @@
       "margin": 0.0307
     },
     {
-      "id": 3340,
       "cluster_id": 8,
       "pattern_name": "Pattern 9: ros, reporting, orthopnea, pancreatic",
       "x": 0.0227,
@@ -1997,7 +1832,6 @@
       "margin": 0.0588
     },
     {
-      "id": 3341,
       "cluster_id": 0,
       "pattern_name": "Pattern 1: circumcision, otitis, congestion, mom",
       "x": -0.4455,
@@ -2008,7 +1842,6 @@
       "margin": 0.0552
     },
     {
-      "id": 3346,
       "cluster_id": 8,
       "pattern_name": "Pattern 9: ros, reporting, orthopnea, pancreatic",
       "x": -0.0842,
@@ -2019,7 +1852,6 @@
       "margin": 0.1416
     },
     {
-      "id": 3348,
       "cluster_id": 2,
       "pattern_name": "Pattern 3: aphasia, toilet, altered, staff",
       "x": -0.0491,
@@ -2030,7 +1862,6 @@
       "margin": 0.0348
     },
     {
-      "id": 3352,
       "cluster_id": 8,
       "pattern_name": "Pattern 9: ros, reporting, orthopnea, pancreatic",
       "x": 0.0831,
@@ -2041,7 +1872,6 @@
       "margin": 0.0347
     },
     {
-      "id": 3376,
       "cluster_id": 6,
       "pattern_name": "Pattern 7: sugars, dietary, cholesterol, lot",
       "x": -0.5139,
@@ -2052,7 +1882,6 @@
       "margin": 0.0833
     },
     {
-      "id": 3381,
       "cluster_id": 8,
       "pattern_name": "Pattern 9: ros, reporting, orthopnea, pancreatic",
       "x": -0.3144,
@@ -2063,7 +1892,6 @@
       "margin": 0.1949
     },
     {
-      "id": 3383,
       "cluster_id": 2,
       "pattern_name": "Pattern 3: aphasia, toilet, altered, staff",
       "x": 0.3693,
@@ -2074,7 +1902,6 @@
       "margin": 0.2848
     },
     {
-      "id": 3393,
       "cluster_id": 2,
       "pattern_name": "Pattern 3: aphasia, toilet, altered, staff",
       "x": -0.1106,
@@ -2085,7 +1912,6 @@
       "margin": 0.0058
     },
     {
-      "id": 3397,
       "cluster_id": 7,
       "pattern_name": "Pattern 8: nodosum, uterus, carcinoma, cmv",
       "x": 0.3733,
@@ -2096,7 +1922,6 @@
       "margin": 0.3498
     },
     {
-      "id": 3405,
       "cluster_id": 2,
       "pattern_name": "Pattern 3: aphasia, toilet, altered, staff",
       "x": 0.3006,
@@ -2107,7 +1932,6 @@
       "margin": 0.277
     },
     {
-      "id": 3412,
       "cluster_id": 4,
       "pattern_name": "Pattern 5: congestive, ventricular, aortic, standpoint",
       "x": 0.3478,
@@ -2118,7 +1942,6 @@
       "margin": 0.0457
     },
     {
-      "id": 3418,
       "cluster_id": 5,
       "pattern_name": "Pattern 6: gravida, grafting, septal, para",
       "x": 0.0712,
@@ -2129,7 +1952,6 @@
       "margin": 0.013
     },
     {
-      "id": 3423,
       "cluster_id": 2,
       "pattern_name": "Pattern 3: aphasia, toilet, altered, staff",
       "x": -0.1376,
@@ -2140,7 +1962,6 @@
       "margin": 0.0059
     },
     {
-      "id": 3434,
       "cluster_id": 0,
       "pattern_name": "Pattern 1: circumcision, otitis, congestion, mom",
       "x": -0.4508,
@@ -2151,7 +1972,6 @@
       "margin": 0.4309
     },
     {
-      "id": 3437,
       "cluster_id": 4,
       "pattern_name": "Pattern 5: congestive, ventricular, aortic, standpoint",
       "x": -0.0717,
@@ -2162,7 +1982,6 @@
       "margin": 0.0231
     },
     {
-      "id": 3439,
       "cluster_id": 7,
       "pattern_name": "Pattern 8: nodosum, uterus, carcinoma, cmv",
       "x": 0.3518,
@@ -2173,7 +1992,6 @@
       "margin": 0.3101
     },
     {
-      "id": 3442,
       "cluster_id": 2,
       "pattern_name": "Pattern 3: aphasia, toilet, altered, staff",
       "x": 0.3301,
@@ -2184,7 +2002,6 @@
       "margin": 0.2039
     },
     {
-      "id": 3443,
       "cluster_id": 2,
       "pattern_name": "Pattern 3: aphasia, toilet, altered, staff",
       "x": 0.2095,
@@ -2195,7 +2012,6 @@
       "margin": 0.0125
     },
     {
-      "id": 3446,
       "cluster_id": 8,
       "pattern_name": "Pattern 9: ros, reporting, orthopnea, pancreatic",
       "x": -0.0467,
@@ -2206,7 +2022,6 @@
       "margin": 0.1986
     },
     {
-      "id": 3460,
       "cluster_id": 2,
       "pattern_name": "Pattern 3: aphasia, toilet, altered, staff",
       "x": 0.124,
@@ -2217,7 +2032,6 @@
       "margin": 0.2441
     },
     {
-      "id": 3462,
       "cluster_id": 8,
       "pattern_name": "Pattern 9: ros, reporting, orthopnea, pancreatic",
       "x": -0.3572,
@@ -2228,7 +2042,6 @@
       "margin": 0.1335
     },
     {
-      "id": 3479,
       "cluster_id": 2,
       "pattern_name": "Pattern 3: aphasia, toilet, altered, staff",
       "x": 0.4463,
@@ -2239,7 +2052,6 @@
       "margin": 0.1278
     },
     {
-      "id": 3490,
       "cluster_id": 8,
       "pattern_name": "Pattern 9: ros, reporting, orthopnea, pancreatic",
       "x": -0.127,
@@ -2250,7 +2062,6 @@
       "margin": 0.023
     },
     {
-      "id": 3518,
       "cluster_id": 7,
       "pattern_name": "Pattern 8: nodosum, uterus, carcinoma, cmv",
       "x": 0.1892,
@@ -2261,7 +2072,6 @@
       "margin": 0.1435
     },
     {
-      "id": 3533,
       "cluster_id": 0,
       "pattern_name": "Pattern 1: circumcision, otitis, congestion, mom",
       "x": -0.1146,
@@ -2272,7 +2082,6 @@
       "margin": 0.0209
     },
     {
-      "id": 3545,
       "cluster_id": 5,
       "pattern_name": "Pattern 6: gravida, grafting, septal, para",
       "x": 0.4248,
@@ -2283,7 +2092,6 @@
       "margin": 0.1653
     },
     {
-      "id": 3607,
       "cluster_id": 1,
       "pattern_name": "Pattern 2: respect, suicidal, epilepsy, paranoid",
       "x": 0.1172,
@@ -2294,7 +2102,6 @@
       "margin": 0.1042
     },
     {
-      "id": 3619,
       "cluster_id": 2,
       "pattern_name": "Pattern 3: aphasia, toilet, altered, staff",
       "x": 0.3171,
@@ -2305,7 +2112,6 @@
       "margin": 0.0291
     },
     {
-      "id": 3668,
       "cluster_id": 7,
       "pattern_name": "Pattern 8: nodosum, uterus, carcinoma, cmv",
       "x": 0.0428,
@@ -2316,7 +2122,6 @@
       "margin": 0.286
     },
     {
-      "id": 3695,
       "cluster_id": 1,
       "pattern_name": "Pattern 2: respect, suicidal, epilepsy, paranoid",
       "x": 0.204,
@@ -2327,7 +2132,6 @@
       "margin": 0.0168
     },
     {
-      "id": 3709,
       "cluster_id": 0,
       "pattern_name": "Pattern 1: circumcision, otitis, congestion, mom",
       "x": -0.4291,
@@ -2338,7 +2142,6 @@
       "margin": 0.2495
     },
     {
-      "id": 3752,
       "cluster_id": 0,
       "pattern_name": "Pattern 1: circumcision, otitis, congestion, mom",
       "x": -0.3228,
@@ -2349,7 +2152,6 @@
       "margin": 0.1622
     },
     {
-      "id": 3753,
       "cluster_id": 5,
       "pattern_name": "Pattern 6: gravida, grafting, septal, para",
       "x": 0.2483,
@@ -2360,7 +2162,6 @@
       "margin": 0.2757
     },
     {
-      "id": 3769,
       "cluster_id": 1,
       "pattern_name": "Pattern 2: respect, suicidal, epilepsy, paranoid",
       "x": -0.22,
@@ -2371,7 +2172,6 @@
       "margin": 0.1067
     },
     {
-      "id": 3770,
       "cluster_id": 0,
       "pattern_name": "Pattern 1: circumcision, otitis, congestion, mom",
       "x": -0.3092,
@@ -2382,7 +2182,6 @@
       "margin": 0.0032
     },
     {
-      "id": 3796,
       "cluster_id": 8,
       "pattern_name": "Pattern 9: ros, reporting, orthopnea, pancreatic",
       "x": -0.4415,
@@ -2393,7 +2192,6 @@
       "margin": 0.2233
     },
     {
-      "id": 3803,
       "cluster_id": 2,
       "pattern_name": "Pattern 3: aphasia, toilet, altered, staff",
       "x": -0.1376,
@@ -2404,7 +2202,6 @@
       "margin": 0.0059
     },
     {
-      "id": 3804,
       "cluster_id": 8,
       "pattern_name": "Pattern 9: ros, reporting, orthopnea, pancreatic",
       "x": -0.2657,
@@ -2415,7 +2212,6 @@
       "margin": 0.0564
     },
     {
-      "id": 3823,
       "cluster_id": 8,
       "pattern_name": "Pattern 9: ros, reporting, orthopnea, pancreatic",
       "x": -0.127,
@@ -2426,7 +2222,6 @@
       "margin": 0.023
     },
     {
-      "id": 3828,
       "cluster_id": 8,
       "pattern_name": "Pattern 9: ros, reporting, orthopnea, pancreatic",
       "x": -0.2526,
@@ -2437,7 +2232,6 @@
       "margin": 0.2063
     },
     {
-      "id": 3837,
       "cluster_id": 0,
       "pattern_name": "Pattern 1: circumcision, otitis, congestion, mom",
       "x": -0.1596,
@@ -2448,7 +2242,6 @@
       "margin": 0.1344
     },
     {
-      "id": 3844,
       "cluster_id": 2,
       "pattern_name": "Pattern 3: aphasia, toilet, altered, staff",
       "x": -0.1106,
@@ -2459,7 +2252,6 @@
       "margin": 0.0058
     },
     {
-      "id": 3845,
       "cluster_id": 2,
       "pattern_name": "Pattern 3: aphasia, toilet, altered, staff",
       "x": 0.3693,
@@ -2470,7 +2262,6 @@
       "margin": 0.2848
     },
     {
-      "id": 3863,
       "cluster_id": 5,
       "pattern_name": "Pattern 6: gravida, grafting, septal, para",
       "x": 0.0712,
@@ -2481,7 +2272,6 @@
       "margin": 0.013
     },
     {
-      "id": 3865,
       "cluster_id": 0,
       "pattern_name": "Pattern 1: circumcision, otitis, congestion, mom",
       "x": -0.1918,
@@ -2492,7 +2282,6 @@
       "margin": 0.1687
     },
     {
-      "id": 3870,
       "cluster_id": 8,
       "pattern_name": "Pattern 9: ros, reporting, orthopnea, pancreatic",
       "x": -0.0467,
@@ -2503,7 +2292,6 @@
       "margin": 0.1986
     },
     {
-      "id": 3871,
       "cluster_id": 8,
       "pattern_name": "Pattern 9: ros, reporting, orthopnea, pancreatic",
       "x": -0.107,
@@ -2514,7 +2302,6 @@
       "margin": 0.0507
     },
     {
-      "id": 3874,
       "cluster_id": 2,
       "pattern_name": "Pattern 3: aphasia, toilet, altered, staff",
       "x": 0.3507,
@@ -2525,7 +2312,6 @@
       "margin": 0.2739
     },
     {
-      "id": 3878,
       "cluster_id": 2,
       "pattern_name": "Pattern 3: aphasia, toilet, altered, staff",
       "x": 0.124,
@@ -2536,7 +2322,6 @@
       "margin": 0.2441
     },
     {
-      "id": 3908,
       "cluster_id": 5,
       "pattern_name": "Pattern 6: gravida, grafting, septal, para",
       "x": 0.2332,
@@ -2547,7 +2332,6 @@
       "margin": 0.0299
     },
     {
-      "id": 3925,
       "cluster_id": 1,
       "pattern_name": "Pattern 2: respect, suicidal, epilepsy, paranoid",
       "x": 0.0023,
@@ -2558,7 +2342,6 @@
       "margin": 0.0258
     },
     {
-      "id": 3931,
       "cluster_id": 2,
       "pattern_name": "Pattern 3: aphasia, toilet, altered, staff",
       "x": 0.1072,
@@ -2569,7 +2352,6 @@
       "margin": 0.0704
     },
     {
-      "id": 3940,
       "cluster_id": 2,
       "pattern_name": "Pattern 3: aphasia, toilet, altered, staff",
       "x": 0.3006,
@@ -2580,7 +2362,6 @@
       "margin": 0.277
     },
     {
-      "id": 3941,
       "cluster_id": 2,
       "pattern_name": "Pattern 3: aphasia, toilet, altered, staff",
       "x": 0.4167,
@@ -2591,7 +2372,6 @@
       "margin": 0.3303
     },
     {
-      "id": 3956,
       "cluster_id": 7,
       "pattern_name": "Pattern 8: nodosum, uterus, carcinoma, cmv",
       "x": 0.3733,
@@ -2602,7 +2382,6 @@
       "margin": 0.3498
     },
     {
-      "id": 3960,
       "cluster_id": 4,
       "pattern_name": "Pattern 5: congestive, ventricular, aortic, standpoint",
       "x": 0.3478,
@@ -2613,7 +2392,6 @@
       "margin": 0.0457
     },
     {
-      "id": 3962,
       "cluster_id": 2,
       "pattern_name": "Pattern 3: aphasia, toilet, altered, staff",
       "x": 0.1859,
@@ -2624,7 +2402,6 @@
       "margin": 0.1294
     },
     {
-      "id": 3990,
       "cluster_id": 6,
       "pattern_name": "Pattern 7: sugars, dietary, cholesterol, lot",
       "x": -0.157,
@@ -2635,7 +2412,6 @@
       "margin": 0.1283
     },
     {
-      "id": 3993,
       "cluster_id": 6,
       "pattern_name": "Pattern 7: sugars, dietary, cholesterol, lot",
       "x": -0.2933,
@@ -2646,7 +2422,6 @@
       "margin": 0.16
     },
     {
-      "id": 4000,
       "cluster_id": 6,
       "pattern_name": "Pattern 7: sugars, dietary, cholesterol, lot",
       "x": -0.0835,
@@ -2657,7 +2432,6 @@
       "margin": 0.2815
     },
     {
-      "id": 4001,
       "cluster_id": 6,
       "pattern_name": "Pattern 7: sugars, dietary, cholesterol, lot",
       "x": -0.2656,
@@ -2668,7 +2442,6 @@
       "margin": 0.2499
     },
     {
-      "id": 4008,
       "cluster_id": 5,
       "pattern_name": "Pattern 6: gravida, grafting, septal, para",
       "x": 0.0868,
@@ -2679,7 +2452,6 @@
       "margin": 0.1512
     },
     {
-      "id": 4014,
       "cluster_id": 5,
       "pattern_name": "Pattern 6: gravida, grafting, septal, para",
       "x": 0.2617,
@@ -2690,7 +2462,6 @@
       "margin": 0.1826
     },
     {
-      "id": 4024,
       "cluster_id": 2,
       "pattern_name": "Pattern 3: aphasia, toilet, altered, staff",
       "x": 0.3301,
@@ -2701,7 +2472,6 @@
       "margin": 0.2039
     },
     {
-      "id": 4032,
       "cluster_id": 5,
       "pattern_name": "Pattern 6: gravida, grafting, septal, para",
       "x": -0.1035,
@@ -2712,7 +2482,6 @@
       "margin": 0.2501
     },
     {
-      "id": 4076,
       "cluster_id": 7,
       "pattern_name": "Pattern 8: nodosum, uterus, carcinoma, cmv",
       "x": 0.3117,
@@ -2723,7 +2492,6 @@
       "margin": 0.3759
     },
     {
-      "id": 4081,
       "cluster_id": 0,
       "pattern_name": "Pattern 1: circumcision, otitis, congestion, mom",
       "x": -0.2464,
@@ -2734,7 +2502,6 @@
       "margin": 0.078
     },
     {
-      "id": 4082,
       "cluster_id": 6,
       "pattern_name": "Pattern 7: sugars, dietary, cholesterol, lot",
       "x": -0.2092,
@@ -2745,7 +2512,6 @@
       "margin": 0.1179
     },
     {
-      "id": 4084,
       "cluster_id": 8,
       "pattern_name": "Pattern 9: ros, reporting, orthopnea, pancreatic",
       "x": -0.5633,
@@ -2756,7 +2522,6 @@
       "margin": 0.1162
     },
     {
-      "id": 4088,
       "cluster_id": 0,
       "pattern_name": "Pattern 1: circumcision, otitis, congestion, mom",
       "x": -0.2068,
@@ -2767,7 +2532,6 @@
       "margin": 0.0204
     },
     {
-      "id": 4091,
       "cluster_id": 0,
       "pattern_name": "Pattern 1: circumcision, otitis, congestion, mom",
       "x": -0.4205,
@@ -2778,7 +2542,6 @@
       "margin": 0.2238
     },
     {
-      "id": 4093,
       "cluster_id": 8,
       "pattern_name": "Pattern 9: ros, reporting, orthopnea, pancreatic",
       "x": -0.3572,
@@ -2789,7 +2552,6 @@
       "margin": 0.1335
     },
     {
-      "id": 4098,
       "cluster_id": 4,
       "pattern_name": "Pattern 5: congestive, ventricular, aortic, standpoint",
       "x": -0.0293,
@@ -2800,7 +2562,6 @@
       "margin": 0.0494
     },
     {
-      "id": 4116,
       "cluster_id": 1,
       "pattern_name": "Pattern 2: respect, suicidal, epilepsy, paranoid",
       "x": -0.0803,
@@ -2811,7 +2572,6 @@
       "margin": 0.1816
     },
     {
-      "id": 4121,
       "cluster_id": 2,
       "pattern_name": "Pattern 3: aphasia, toilet, altered, staff",
       "x": 0.0904,
@@ -2822,7 +2582,6 @@
       "margin": 0.2168
     },
     {
-      "id": 4129,
       "cluster_id": 4,
       "pattern_name": "Pattern 5: congestive, ventricular, aortic, standpoint",
       "x": 0.1249,
@@ -2833,7 +2592,6 @@
       "margin": 0.1574
     },
     {
-      "id": 4130,
       "cluster_id": 2,
       "pattern_name": "Pattern 3: aphasia, toilet, altered, staff",
       "x": 0.1116,
@@ -2844,7 +2602,6 @@
       "margin": 0.1837
     },
     {
-      "id": 4132,
       "cluster_id": 0,
       "pattern_name": "Pattern 1: circumcision, otitis, congestion, mom",
       "x": -0.4036,
@@ -2855,7 +2612,6 @@
       "margin": 0.0502
     },
     {
-      "id": 4137,
       "cluster_id": 5,
       "pattern_name": "Pattern 6: gravida, grafting, septal, para",
       "x": -0.1104,
@@ -2866,7 +2622,6 @@
       "margin": 0.1475
     },
     {
-      "id": 4145,
       "cluster_id": 4,
       "pattern_name": "Pattern 5: congestive, ventricular, aortic, standpoint",
       "x": -0.0994,
@@ -2877,7 +2632,6 @@
       "margin": 0.0095
     },
     {
-      "id": 4146,
       "cluster_id": 0,
       "pattern_name": "Pattern 1: circumcision, otitis, congestion, mom",
       "x": 0.0108,
@@ -2888,7 +2642,6 @@
       "margin": 0.2944
     },
     {
-      "id": 4149,
       "cluster_id": 4,
       "pattern_name": "Pattern 5: congestive, ventricular, aortic, standpoint",
       "x": -0.0054,
@@ -2899,7 +2652,6 @@
       "margin": 0.2514
     },
     {
-      "id": 4151,
       "cluster_id": 1,
       "pattern_name": "Pattern 2: respect, suicidal, epilepsy, paranoid",
       "x": 0.0491,
@@ -2910,7 +2662,6 @@
       "margin": 0.0382
     },
     {
-      "id": 4152,
       "cluster_id": 1,
       "pattern_name": "Pattern 2: respect, suicidal, epilepsy, paranoid",
       "x": -0.1749,
@@ -2921,7 +2672,6 @@
       "margin": 0.1177
     },
     {
-      "id": 4162,
       "cluster_id": 2,
       "pattern_name": "Pattern 3: aphasia, toilet, altered, staff",
       "x": 0.2683,
@@ -2932,7 +2682,6 @@
       "margin": 0.1239
     },
     {
-      "id": 4163,
       "cluster_id": 2,
       "pattern_name": "Pattern 3: aphasia, toilet, altered, staff",
       "x": 0.3249,
@@ -2943,7 +2692,6 @@
       "margin": 0.0802
     },
     {
-      "id": 4172,
       "cluster_id": 1,
       "pattern_name": "Pattern 2: respect, suicidal, epilepsy, paranoid",
       "x": 0.0289,
@@ -2954,7 +2702,6 @@
       "margin": 0.1569
     },
     {
-      "id": 4173,
       "cluster_id": 1,
       "pattern_name": "Pattern 2: respect, suicidal, epilepsy, paranoid",
       "x": 0.1522,
@@ -2965,7 +2712,6 @@
       "margin": 0.0647
     },
     {
-      "id": 4187,
       "cluster_id": 8,
       "pattern_name": "Pattern 9: ros, reporting, orthopnea, pancreatic",
       "x": -0.1636,
@@ -2976,7 +2722,6 @@
       "margin": 0.0783
     },
     {
-      "id": 4193,
       "cluster_id": 4,
       "pattern_name": "Pattern 5: congestive, ventricular, aortic, standpoint",
       "x": 0.0348,
@@ -2987,7 +2732,6 @@
       "margin": 0.0019
     },
     {
-      "id": 4208,
       "cluster_id": 8,
       "pattern_name": "Pattern 9: ros, reporting, orthopnea, pancreatic",
       "x": -0.2065,
@@ -2998,7 +2742,6 @@
       "margin": 0.2064
     },
     {
-      "id": 4209,
       "cluster_id": 5,
       "pattern_name": "Pattern 6: gravida, grafting, septal, para",
       "x": -0.2045,
@@ -3009,7 +2752,6 @@
       "margin": 0.0228
     },
     {
-      "id": 4245,
       "cluster_id": 1,
       "pattern_name": "Pattern 2: respect, suicidal, epilepsy, paranoid",
       "x": -0.1943,
@@ -3020,7 +2762,6 @@
       "margin": 0.117
     },
     {
-      "id": 4249,
       "cluster_id": 9,
       "pattern_name": "Pattern 10: bunion, neuropsychological, hallux, shoes",
       "x": 0.311,
@@ -3031,7 +2772,6 @@
       "margin": 0.1518
     },
     {
-      "id": 4252,
       "cluster_id": 1,
       "pattern_name": "Pattern 2: respect, suicidal, epilepsy, paranoid",
       "x": -0.1563,
@@ -3042,7 +2782,6 @@
       "margin": 0.1692
     },
     {
-      "id": 4260,
       "cluster_id": 1,
       "pattern_name": "Pattern 2: respect, suicidal, epilepsy, paranoid",
       "x": -0.1307,
@@ -3053,7 +2792,6 @@
       "margin": 0.1316
     },
     {
-      "id": 4263,
       "cluster_id": 3,
       "pattern_name": "Pattern 4: l4, epidural, l3, nerve",
       "x": -0.1579,
@@ -3064,7 +2802,6 @@
       "margin": 0.0523
     },
     {
-      "id": 4266,
       "cluster_id": 0,
       "pattern_name": "Pattern 1: circumcision, otitis, congestion, mom",
       "x": -0.2675,
@@ -3075,7 +2812,6 @@
       "margin": 0.1297
     },
     {
-      "id": 4272,
       "cluster_id": 3,
       "pattern_name": "Pattern 4: l4, epidural, l3, nerve",
       "x": -0.0762,
@@ -3086,7 +2822,6 @@
       "margin": 0.2274
     },
     {
-      "id": 4278,
       "cluster_id": 8,
       "pattern_name": "Pattern 9: ros, reporting, orthopnea, pancreatic",
       "x": -0.1253,
@@ -3097,7 +2832,6 @@
       "margin": 0.1285
     },
     {
-      "id": 4283,
       "cluster_id": 7,
       "pattern_name": "Pattern 8: nodosum, uterus, carcinoma, cmv",
       "x": 0.0151,
@@ -3108,7 +2842,6 @@
       "margin": 0.2874
     },
     {
-      "id": 4290,
       "cluster_id": 2,
       "pattern_name": "Pattern 3: aphasia, toilet, altered, staff",
       "x": -0.0654,
@@ -3119,7 +2852,6 @@
       "margin": 0.0142
     },
     {
-      "id": 4291,
       "cluster_id": 7,
       "pattern_name": "Pattern 8: nodosum, uterus, carcinoma, cmv",
       "x": 0.1705,
@@ -3130,7 +2862,6 @@
       "margin": 0.1173
     },
     {
-      "id": 4292,
       "cluster_id": 3,
       "pattern_name": "Pattern 4: l4, epidural, l3, nerve",
       "x": 0.1739,
@@ -3141,7 +2872,6 @@
       "margin": 0.4543
     },
     {
-      "id": 4301,
       "cluster_id": 8,
       "pattern_name": "Pattern 9: ros, reporting, orthopnea, pancreatic",
       "x": -0.2526,
@@ -3152,7 +2882,6 @@
       "margin": 0.2063
     },
     {
-      "id": 4308,
       "cluster_id": 1,
       "pattern_name": "Pattern 2: respect, suicidal, epilepsy, paranoid",
       "x": 0.0277,
@@ -3163,7 +2892,6 @@
       "margin": 0.0394
     },
     {
-      "id": 4312,
       "cluster_id": 7,
       "pattern_name": "Pattern 8: nodosum, uterus, carcinoma, cmv",
       "x": 0.1892,
@@ -3174,7 +2902,6 @@
       "margin": 0.1435
     },
     {
-      "id": 4323,
       "cluster_id": 1,
       "pattern_name": "Pattern 2: respect, suicidal, epilepsy, paranoid",
       "x": -0.1807,
@@ -3185,7 +2912,6 @@
       "margin": 0.3047
     },
     {
-      "id": 4329,
       "cluster_id": 5,
       "pattern_name": "Pattern 6: gravida, grafting, septal, para",
       "x": 0.0868,
@@ -3196,7 +2922,6 @@
       "margin": 0.1512
     },
     {
-      "id": 4341,
       "cluster_id": 7,
       "pattern_name": "Pattern 8: nodosum, uterus, carcinoma, cmv",
       "x": -0.027,
@@ -3207,7 +2932,6 @@
       "margin": 0.2432
     },
     {
-      "id": 4355,
       "cluster_id": 8,
       "pattern_name": "Pattern 9: ros, reporting, orthopnea, pancreatic",
       "x": -0.0683,
@@ -3218,7 +2942,6 @@
       "margin": 0.0247
     },
     {
-      "id": 4356,
       "cluster_id": 3,
       "pattern_name": "Pattern 4: l4, epidural, l3, nerve",
       "x": 0.0153,
@@ -3229,7 +2952,6 @@
       "margin": 0.1798
     },
     {
-      "id": 4364,
       "cluster_id": 8,
       "pattern_name": "Pattern 9: ros, reporting, orthopnea, pancreatic",
       "x": 0.0101,
@@ -3240,7 +2962,6 @@
       "margin": 0.0307
     },
     {
-      "id": 4371,
       "cluster_id": 3,
       "pattern_name": "Pattern 4: l4, epidural, l3, nerve",
       "x": 0.0867,
@@ -3251,7 +2972,6 @@
       "margin": 0.0307
     },
     {
-      "id": 4376,
       "cluster_id": 0,
       "pattern_name": "Pattern 1: circumcision, otitis, congestion, mom",
       "x": -0.4455,
@@ -3262,7 +2982,6 @@
       "margin": 0.0552
     },
     {
-      "id": 4379,
       "cluster_id": 8,
       "pattern_name": "Pattern 9: ros, reporting, orthopnea, pancreatic",
       "x": 0.0227,
@@ -3273,7 +2992,6 @@
       "margin": 0.0588
     },
     {
-      "id": 4385,
       "cluster_id": 8,
       "pattern_name": "Pattern 9: ros, reporting, orthopnea, pancreatic",
       "x": -0.0842,
@@ -3284,7 +3002,6 @@
       "margin": 0.1416
     },
     {
-      "id": 4389,
       "cluster_id": 2,
       "pattern_name": "Pattern 3: aphasia, toilet, altered, staff",
       "x": -0.0491,
@@ -3295,7 +3012,6 @@
       "margin": 0.0348
     },
     {
-      "id": 4398,
       "cluster_id": 8,
       "pattern_name": "Pattern 9: ros, reporting, orthopnea, pancreatic",
       "x": 0.0831,
@@ -3306,7 +3022,6 @@
       "margin": 0.0347
     },
     {
-      "id": 4406,
       "cluster_id": 8,
       "pattern_name": "Pattern 9: ros, reporting, orthopnea, pancreatic",
       "x": -0.3144,
@@ -3317,7 +3032,6 @@
       "margin": 0.1949
     },
     {
-      "id": 4426,
       "cluster_id": 1,
       "pattern_name": "Pattern 2: respect, suicidal, epilepsy, paranoid",
       "x": -0.1666,
@@ -3328,7 +3042,6 @@
       "margin": 0.1194
     },
     {
-      "id": 4434,
       "cluster_id": 0,
       "pattern_name": "Pattern 1: circumcision, otitis, congestion, mom",
       "x": -0.3228,
@@ -3339,7 +3052,6 @@
       "margin": 0.1622
     },
     {
-      "id": 4437,
       "cluster_id": 8,
       "pattern_name": "Pattern 9: ros, reporting, orthopnea, pancreatic",
       "x": -0.1905,
@@ -3350,7 +3062,6 @@
       "margin": 0.0011
     },
     {
-      "id": 4462,
       "cluster_id": 6,
       "pattern_name": "Pattern 7: sugars, dietary, cholesterol, lot",
       "x": -0.157,
@@ -3361,7 +3072,6 @@
       "margin": 0.1283
     },
     {
-      "id": 4468,
       "cluster_id": 3,
       "pattern_name": "Pattern 4: l4, epidural, l3, nerve",
       "x": 0.3473,
@@ -3372,7 +3082,6 @@
       "margin": 0.0012
     },
     {
-      "id": 4471,
       "cluster_id": 1,
       "pattern_name": "Pattern 2: respect, suicidal, epilepsy, paranoid",
       "x": 0.1172,
@@ -3383,7 +3092,6 @@
       "margin": 0.1042
     },
     {
-      "id": 4474,
       "cluster_id": 6,
       "pattern_name": "Pattern 7: sugars, dietary, cholesterol, lot",
       "x": -0.2933,
@@ -3394,7 +3102,6 @@
       "margin": 0.16
     },
     {
-      "id": 4475,
       "cluster_id": 5,
       "pattern_name": "Pattern 6: gravida, grafting, septal, para",
       "x": 0.0712,
@@ -3405,7 +3112,6 @@
       "margin": 0.013
     },
     {
-      "id": 4480,
       "cluster_id": 8,
       "pattern_name": "Pattern 9: ros, reporting, orthopnea, pancreatic",
       "x": -0.1149,
@@ -3416,7 +3122,6 @@
       "margin": 0.057
     },
     {
-      "id": 4491,
       "cluster_id": 0,
       "pattern_name": "Pattern 1: circumcision, otitis, congestion, mom",
       "x": -0.3092,
@@ -3427,7 +3132,6 @@
       "margin": 0.0032
     },
     {
-      "id": 4493,
       "cluster_id": 1,
       "pattern_name": "Pattern 2: respect, suicidal, epilepsy, paranoid",
       "x": 0.1253,
@@ -3438,7 +3142,6 @@
       "margin": 0.0829
     },
     {
-      "id": 4501,
       "cluster_id": 1,
       "pattern_name": "Pattern 2: respect, suicidal, epilepsy, paranoid",
       "x": -0.22,
@@ -3449,7 +3152,6 @@
       "margin": 0.1067
     },
     {
-      "id": 4512,
       "cluster_id": 0,
       "pattern_name": "Pattern 1: circumcision, otitis, congestion, mom",
       "x": -0.4508,
@@ -3460,7 +3162,6 @@
       "margin": 0.4309
     },
     {
-      "id": 4522,
       "cluster_id": 2,
       "pattern_name": "Pattern 3: aphasia, toilet, altered, staff",
       "x": 0.1541,
@@ -3471,7 +3172,6 @@
       "margin": 0.0454
     },
     {
-      "id": 4524,
       "cluster_id": 7,
       "pattern_name": "Pattern 8: nodosum, uterus, carcinoma, cmv",
       "x": 0.0428,
@@ -3482,7 +3182,6 @@
       "margin": 0.286
     },
     {
-      "id": 4525,
       "cluster_id": 4,
       "pattern_name": "Pattern 5: congestive, ventricular, aortic, standpoint",
       "x": -0.0717,
@@ -3493,7 +3192,6 @@
       "margin": 0.0231
     },
     {
-      "id": 4532,
       "cluster_id": 4,
       "pattern_name": "Pattern 5: congestive, ventricular, aortic, standpoint",
       "x": 0.087,
@@ -3504,7 +3202,6 @@
       "margin": 0.2415
     },
     {
-      "id": 4533,
       "cluster_id": 4,
       "pattern_name": "Pattern 5: congestive, ventricular, aortic, standpoint",
       "x": 0.2586,
@@ -3515,7 +3212,6 @@
       "margin": 0.3905
     },
     {
-      "id": 4543,
       "cluster_id": 6,
       "pattern_name": "Pattern 7: sugars, dietary, cholesterol, lot",
       "x": -0.0835,
@@ -3526,7 +3222,6 @@
       "margin": 0.2815
     },
     {
-      "id": 4546,
       "cluster_id": 2,
       "pattern_name": "Pattern 3: aphasia, toilet, altered, staff",
       "x": 0.3301,
@@ -3537,7 +3232,6 @@
       "margin": 0.2039
     },
     {
-      "id": 4548,
       "cluster_id": 7,
       "pattern_name": "Pattern 8: nodosum, uterus, carcinoma, cmv",
       "x": 0.3518,
@@ -3548,7 +3242,6 @@
       "margin": 0.3101
     },
     {
-      "id": 4550,
       "cluster_id": 8,
       "pattern_name": "Pattern 9: ros, reporting, orthopnea, pancreatic",
       "x": -0.0467,
@@ -3559,7 +3252,6 @@
       "margin": 0.1986
     },
     {
-      "id": 4551,
       "cluster_id": 7,
       "pattern_name": "Pattern 8: nodosum, uterus, carcinoma, cmv",
       "x": 0.3117,
@@ -3570,7 +3262,6 @@
       "margin": 0.3759
     },
     {
-      "id": 4552,
       "cluster_id": 3,
       "pattern_name": "Pattern 4: l4, epidural, l3, nerve",
       "x": 0.1885,
@@ -3581,7 +3272,6 @@
       "margin": 0.0186
     },
     {
-      "id": 4561,
       "cluster_id": 8,
       "pattern_name": "Pattern 9: ros, reporting, orthopnea, pancreatic",
       "x": 0.0259,
@@ -3592,7 +3282,6 @@
       "margin": 0.0214
     },
     {
-      "id": 4569,
       "cluster_id": 4,
       "pattern_name": "Pattern 5: congestive, ventricular, aortic, standpoint",
       "x": 0.0819,
@@ -3603,7 +3292,6 @@
       "margin": 0.2508
     },
     {
-      "id": 4578,
       "cluster_id": 8,
       "pattern_name": "Pattern 9: ros, reporting, orthopnea, pancreatic",
       "x": -0.107,
@@ -3614,7 +3302,6 @@
       "margin": 0.0507
     },
     {
-      "id": 4581,
       "cluster_id": 1,
       "pattern_name": "Pattern 2: respect, suicidal, epilepsy, paranoid",
       "x": 0.1868,
@@ -3625,7 +3312,6 @@
       "margin": 0.0198
     },
     {
-      "id": 4589,
       "cluster_id": 5,
       "pattern_name": "Pattern 6: gravida, grafting, septal, para",
       "x": -0.1035,
@@ -3636,7 +3322,6 @@
       "margin": 0.2501
     },
     {
-      "id": 4593,
       "cluster_id": 1,
       "pattern_name": "Pattern 2: respect, suicidal, epilepsy, paranoid",
       "x": 0.1411,
@@ -3647,7 +3332,6 @@
       "margin": 0.173
     },
     {
-      "id": 4599,
       "cluster_id": 3,
       "pattern_name": "Pattern 4: l4, epidural, l3, nerve",
       "x": -0.0762,
@@ -3658,7 +3342,6 @@
       "margin": 0.2274
     },
     {
-      "id": 4612,
       "cluster_id": 8,
       "pattern_name": "Pattern 9: ros, reporting, orthopnea, pancreatic",
       "x": -0.097,
@@ -3669,7 +3352,6 @@
       "margin": 0.0715
     },
     {
-      "id": 4665,
       "cluster_id": 4,
       "pattern_name": "Pattern 5: congestive, ventricular, aortic, standpoint",
       "x": 0.1249,
@@ -3680,7 +3362,6 @@
       "margin": 0.1574
     },
     {
-      "id": 4681,
       "cluster_id": 1,
       "pattern_name": "Pattern 2: respect, suicidal, epilepsy, paranoid",
       "x": 0.0491,
@@ -3691,7 +3372,6 @@
       "margin": 0.0382
     },
     {
-      "id": 4684,
       "cluster_id": 4,
       "pattern_name": "Pattern 5: congestive, ventricular, aortic, standpoint",
       "x": -0.0054,
@@ -3702,7 +3382,6 @@
       "margin": 0.2514
     },
     {
-      "id": 4689,
       "cluster_id": 4,
       "pattern_name": "Pattern 5: congestive, ventricular, aortic, standpoint",
       "x": -0.0994,
@@ -3713,7 +3392,6 @@
       "margin": 0.0095
     },
     {
-      "id": 4706,
       "cluster_id": 4,
       "pattern_name": "Pattern 5: congestive, ventricular, aortic, standpoint",
       "x": 0.3555,
@@ -3724,7 +3402,6 @@
       "margin": 0.2208
     },
     {
-      "id": 4711,
       "cluster_id": 4,
       "pattern_name": "Pattern 5: congestive, ventricular, aortic, standpoint",
       "x": 0.0348,
@@ -3735,7 +3412,6 @@
       "margin": 0.0019
     },
     {
-      "id": 4718,
       "cluster_id": 4,
       "pattern_name": "Pattern 5: congestive, ventricular, aortic, standpoint",
       "x": 0.4251,
@@ -3746,7 +3422,6 @@
       "margin": 0.0098
     },
     {
-      "id": 4734,
       "cluster_id": 8,
       "pattern_name": "Pattern 9: ros, reporting, orthopnea, pancreatic",
       "x": -0.1253,
@@ -3757,7 +3432,6 @@
       "margin": 0.1285
     },
     {
-      "id": 4744,
       "cluster_id": 7,
       "pattern_name": "Pattern 8: nodosum, uterus, carcinoma, cmv",
       "x": 0.1705,
@@ -3768,7 +3442,6 @@
       "margin": 0.1173
     },
     {
-      "id": 4789,
       "cluster_id": 6,
       "pattern_name": "Pattern 7: sugars, dietary, cholesterol, lot",
       "x": -0.5139,
@@ -3779,7 +3452,6 @@
       "margin": 0.0833
     },
     {
-      "id": 4831,
       "cluster_id": 2,
       "pattern_name": "Pattern 3: aphasia, toilet, altered, staff",
       "x": 0.1072,
@@ -3790,7 +3462,6 @@
       "margin": 0.0704
     },
     {
-      "id": 4845,
       "cluster_id": 4,
       "pattern_name": "Pattern 5: congestive, ventricular, aortic, standpoint",
       "x": 0.2191,
@@ -3801,7 +3472,6 @@
       "margin": 0.2181
     },
     {
-      "id": 4889,
       "cluster_id": 4,
       "pattern_name": "Pattern 5: congestive, ventricular, aortic, standpoint",
       "x": 0.087,
@@ -3812,7 +3482,6 @@
       "margin": 0.2415
     },
     {
-      "id": 4901,
       "cluster_id": 4,
       "pattern_name": "Pattern 5: congestive, ventricular, aortic, standpoint",
       "x": 0.0443,
@@ -3823,7 +3492,6 @@
       "margin": 0.3431
     },
     {
-      "id": 4904,
       "cluster_id": 4,
       "pattern_name": "Pattern 5: congestive, ventricular, aortic, standpoint",
       "x": 0.2586,
@@ -3834,7 +3502,6 @@
       "margin": 0.3905
     },
     {
-      "id": 4954,
       "cluster_id": 0,
       "pattern_name": "Pattern 1: circumcision, otitis, congestion, mom",
       "x": -0.1918,
@@ -3845,7 +3512,6 @@
       "margin": 0.1687
     },
     {
-      "id": 4956,
       "cluster_id": 4,
       "pattern_name": "Pattern 5: congestive, ventricular, aortic, standpoint",
       "x": 0.1699,
@@ -3856,7 +3522,6 @@
       "margin": 0.1741
     },
     {
-      "id": 4965,
       "cluster_id": 4,
       "pattern_name": "Pattern 5: congestive, ventricular, aortic, standpoint",
       "x": 0.0819,
@@ -3867,7 +3532,6 @@
       "margin": 0.2508
     },
     {
-      "id": 4974,
       "cluster_id": 8,
       "pattern_name": "Pattern 9: ros, reporting, orthopnea, pancreatic",
       "x": -0.107,
@@ -3878,7 +3542,6 @@
       "margin": 0.0507
     },
     {
-      "id": 4985,
       "cluster_id": 8,
       "pattern_name": "Pattern 9: ros, reporting, orthopnea, pancreatic",
       "x": 0.0259,
@@ -3889,7 +3552,6 @@
       "margin": 0.0214
     },
     {
-      "id": 4993,
       "cluster_id": 5,
       "pattern_name": "Pattern 6: gravida, grafting, septal, para",
       "x": 0.1493,
@@ -3900,7 +3562,6 @@
       "margin": 0.127
     },
     {
-      "id": 4996,
       "cluster_id": 6,
       "pattern_name": "Pattern 7: sugars, dietary, cholesterol, lot",
       "x": -0.5139,
@@ -3911,7 +3572,6 @@
       "margin": 0.0833
     },
     {
-      "id": 4998,
       "cluster_id": 1,
       "pattern_name": "Pattern 2: respect, suicidal, epilepsy, paranoid",
       "x": 0.1868,
